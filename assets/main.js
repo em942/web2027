@@ -70,74 +70,15 @@ if(informe360Graphic){
 }
 
 
-/* Consentimiento de cookies y carga condicional de Google Analytics */
-const COOKIE_CONSENT_KEY='baetica_cookie_consent';
-const COOKIE_CONSENT_MAX_AGE=1000*60*60*24*183; // aprox. 6 meses
-const cookieBanner=document.getElementById('cookie-banner');
-const cookieAccept=document.querySelector('[data-cookie-accept]');
-const cookieReject=document.querySelector('[data-cookie-reject]');
-const cookieSettings=document.querySelectorAll('[data-cookie-settings]');
 
-function getCookieConsent(){
-  try{
-    const raw=localStorage.getItem(COOKIE_CONSENT_KEY);
-    if(!raw) return null;
-    const saved=JSON.parse(raw);
-    if(!saved || !saved.choice || !saved.date) return null;
-    if(Date.now()-saved.date>COOKIE_CONSENT_MAX_AGE){
-      localStorage.removeItem(COOKIE_CONSENT_KEY);
-      return null;
-    }
-    return saved.choice;
-  }catch(e){ return null; }
-}
-
-function saveCookieConsent(choice){
-  try{
-    localStorage.setItem(COOKIE_CONSENT_KEY,JSON.stringify({choice,date:Date.now()}));
-  }catch(e){}
-}
-
-function loadAnalytics(){
-  const gaId=document.documentElement.dataset.gaId;
-  if(!gaId || window.__baeticaAnalyticsLoaded) return;
-  window.__baeticaAnalyticsLoaded=true;
-  const s=document.createElement('script');
-  s.async=true;
-  s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(gaId);
-  document.head.appendChild(s);
-  window.dataLayer=window.dataLayer||[];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag=gtag;
-  gtag('js',new Date());
-  gtag('config',gaId);
-}
-
-function showCookieBanner(){ if(cookieBanner) cookieBanner.hidden=false; }
-function hideCookieBanner(){ if(cookieBanner) cookieBanner.hidden=true; }
-
-function applyCookieChoice(choice){
-  if(choice==='accepted') loadAnalytics();
-  hideCookieBanner();
-}
-
-if(cookieAccept){
-  cookieAccept.addEventListener('click',()=>{
-    saveCookieConsent('accepted');
-    applyCookieChoice('accepted');
-  });
-}
-if(cookieReject){
-  cookieReject.addEventListener('click',()=>{
-    saveCookieConsent('rejected');
-    applyCookieChoice('rejected');
-  });
-}
-cookieSettings.forEach(btn=>btn.addEventListener('click',showCookieBanner));
-
-const existingCookieConsent=getCookieConsent();
-if(existingCookieConsent){
-  applyCookieChoice(existingCookieConsent);
-}else{
-  showCookieBanner();
+/* Umami: se activa cuando se incorpora el Website ID de Umami Cloud */
+const umamiId=document.documentElement.dataset.umamiId;
+if(umamiId){
+  const umamiScript=document.createElement('script');
+  umamiScript.defer=true;
+  umamiScript.src='https://cloud.umami.is/script.js';
+  umamiScript.dataset.websiteId=umamiId;
+  umamiScript.dataset.domains=window.location.hostname;
+  umamiScript.dataset.excludeSearch='true';
+  document.head.appendChild(umamiScript);
 }
