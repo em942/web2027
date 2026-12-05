@@ -50,3 +50,21 @@ if('IntersectionObserver' in window){
 }else{
   revealTargets.forEach(el=>el.classList.add('is-visible'));
 }
+
+
+const informe360Graphic=document.querySelector('.informe360-graphic');
+if(informe360Graphic){
+  if('IntersectionObserver' in window){
+    const graphicObserver=new IntersectionObserver((entries,observer)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    },{threshold:.18,rootMargin:'0px 0px -8% 0px'});
+    graphicObserver.observe(informe360Graphic);
+  }else{
+    informe360Graphic.classList.add('is-visible');
+  }
+}
