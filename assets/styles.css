@@ -63,11 +63,11 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.04em;ma
 .privacy{display:flex!important;grid-template-columns:auto 1fr!important;align-items:center;gap:8px!important}
 .privacy input{width:auto}
 .contact-form button{justify-self:start;border:0;background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;font-weight:700;cursor:pointer}
-.site-footer{background:var(--ink);color:#fff;padding:30px 0}
-.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:30px;align-items:start}
-.site-footer small{color:var(--green);text-transform:uppercase;font-size:10px;letter-spacing:.08em}
-.site-footer p{margin:6px 0 0;font-size:13px;color:#c5cdcf}
-.footer-pill{display:inline-block;background:var(--green);color:var(--ink);padding:10px 16px;border-radius:999px;font-size:12px;font-weight:900}
+
+
+
+
+
 @media(max-width:900px){
   .site-nav{display:none;position:absolute;top:64px;left:0;right:0;background:white;padding:22px 24px;flex-direction:column;border-bottom:1px solid #ddd}
   .site-nav.open{display:flex}.menu-toggle{display:block}
@@ -75,7 +75,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.04em;ma
   .two-col,.approach-grid{grid-template-columns:1fr;gap:36px}
   .copy-block,.section-heading>p{padding-top:0}
   .service-grid{padding-top:0}
-  .footer-grid{grid-template-columns:1fr 1fr}
+  
 }
 @media(max-width:640px){
   .shell{width:min(100% - 30px,1120px)}
@@ -85,7 +85,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.04em;ma
   .orbit{width:92vw}
   .orbit-core{width:126px;height:126px;font-size:14px}
   .orbit-item{width:112px;font-size:11px;padding:8px}
-  .footer-grid{grid-template-columns:1fr}
+  
 }
 
 /* Aparición suave de contenidos al entrar en pantalla */
@@ -116,3 +116,108 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.04em;ma
 .hero-scrollcue{position:absolute;right:28px;bottom:28px;z-index:3;color:#fff;font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.72}
 .hero-scrollcue::after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.55);margin:10px auto 0}
 @media(max-width:640px){.hero-scrollcue{right:16px;bottom:18px}}
+
+
+/* Footer inspirado en baetica.com */
+.site-footer{background:#fff;color:var(--ink);padding:0}
+.baetica-footer-main{
+  display:grid;
+  grid-template-columns:1.55fr .55fr .75fr 1.15fr .85fr;
+  gap:34px;
+  align-items:center;
+  padding-top:54px;
+  padding-bottom:40px;
+}
+.footer-logo{
+  display:inline-flex;
+  align-items:flex-start;
+  font-size:clamp(2.4rem,4vw,4.2rem);
+  line-height:.9;
+  font-weight:900;
+  letter-spacing:-.06em;
+  color:#1179ff;
+}
+.footer-logo span{
+  color:var(--green);
+  font-size:.22em;
+  margin:5px 0 0 4px;
+}
+.baetica-footer-social{display:flex;gap:12px;align-items:center}
+.baetica-footer-social a{
+  width:24px;
+  height:24px;
+  display:grid;
+  place-items:center;
+  font-size:13px;
+  font-weight:900;
+  color:var(--ink);
+  text-transform:lowercase;
+}
+.baetica-footer-social a:hover,
+.baetica-footer-contact a:hover,
+.baetica-footer-legal a:hover{color:var(--green)}
+.baetica-footer-contact a{
+  font-size:16px;
+  font-weight:700;
+}
+.baetica-footer-legal{
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+}
+.baetica-footer-legal a{
+  font-size:12px;
+  line-height:1.35;
+}
+.baetica-footer-payments{
+  justify-self:end;
+}
+.baetica-footer-payments a{
+  display:inline-block;
+  padding:12px 20px;
+  background:var(--green);
+  color:var(--ink);
+  border-radius:999px;
+  font-size:12px;
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  transition:transform .25s ease,filter .25s ease;
+}
+.baetica-footer-payments a:hover{transform:translateY(-2px);filter:brightness(.96)}
+.baetica-footer-bar{background:var(--green)}
+.baetica-footer-bar-inner{
+  min-height:46px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.baetica-footer-bar p{
+  margin:0;
+  font-size:12px;
+  color:var(--ink);
+}
+.baetica-footer-bar a{
+  font-size:24px;
+  line-height:1;
+  color:var(--ink);
+}
+@media(max-width:900px){
+  .baetica-footer-main{
+    grid-template-columns:1.2fr 1fr;
+    align-items:start;
+  }
+  .baetica-footer-payments{justify-self:start}
+}
+@media(max-width:640px){
+  .baetica-footer-main{
+    grid-template-columns:1fr;
+    gap:22px;
+    padding-top:42px;
+    padding-bottom:32px;
+  }
+  .baetica-footer-bar-inner{
+    min-height:54px;
+  }
+}
