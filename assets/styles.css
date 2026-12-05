@@ -209,3 +209,14 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.04em;ma
     min-height:54px;
   }
 }
+
+/* Unifica textos secundarios sobre fondos claros */
+.light .section-heading>p,
+.soft .section-heading>p,
+.light .copy-block,
+.soft .copy-block{
+  font-size:22px;
+  line-height:1.45;
+  font-weight:400;
+  color:#4b5355;
+}
