@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/branding", "destination": "/comunicacion-grafica/", "statusCode": 301 },
+    { "source": "/branding/", "destination": "/comunicacion-grafica/", "statusCode": 301 },
+    { "source": "/contacto", "destination": "/#contacto", "statusCode": 301 },
+    { "source": "/contacto/", "destination": "/#contacto", "statusCode": 301 },
+    { "source": "/nosotros", "destination": "/#objetivo", "statusCode": 301 },
+    { "source": "/nosotros/", "destination": "/#objetivo", "statusCode": 301 }
+  ]
+}
