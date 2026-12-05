@@ -18,11 +18,11 @@ a{color:inherit;text-decoration:none}
 .site-nav{display:flex;gap:22px;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
 .site-nav a:hover,.text-link:hover,.project-card a:hover{color:var(--green)}
 .menu-toggle{display:none;border:0;background:none;font:inherit}
-.hero{position:relative;min-height:72vh;display:flex;align-items:flex-end;overflow:hidden;background:#1f2729}
+.hero{position:relative;min-height:calc(100vh - 64px);display:flex;align-items:flex-end;overflow:hidden;background:#1f2729}
 .hero-media,.hero-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero-fallback{background:linear-gradient(135deg,#495055,#1a2225)}
 .hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.58),rgba(0,0,0,.12))}
-.hero-content{position:relative;z-index:2;padding:0 0 56px}
+.hero-content{position:relative;z-index:2;padding:0 0 64px}
 .hero h1{margin:0;color:#fff;font-size:clamp(2.6rem,6vw,5.7rem);line-height:.96;letter-spacing:-.045em;max-width:760px}
 .section{padding:88px 0}
 .light{background:#fff}
@@ -71,7 +71,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.04em;ma
 @media(max-width:900px){
   .site-nav{display:none;position:absolute;top:64px;left:0;right:0;background:white;padding:22px 24px;flex-direction:column;border-bottom:1px solid #ddd}
   .site-nav.open{display:flex}.menu-toggle{display:block}
-  .hero{min-height:64vh}.hero-content{padding-bottom:36px}
+  .hero{min-height:calc(100vh - 64px)}.hero-content{padding-bottom:40px}
   .two-col,.approach-grid{grid-template-columns:1fr;gap:36px}
   .copy-block,.section-heading>p{padding-top:0}
   .service-grid{padding-top:0}
@@ -112,3 +112,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.04em;ma
     transition:none;
   }
 }
+
+.hero-scrollcue{position:absolute;right:28px;bottom:28px;z-index:3;color:#fff;font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.72}
+.hero-scrollcue::after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.55);margin:10px auto 0}
+@media(max-width:640px){.hero-scrollcue{right:16px;bottom:18px}}
