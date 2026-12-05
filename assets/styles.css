@@ -62,7 +62,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.04em;ma
 .contact-form textarea{resize:vertical}
 .privacy{display:flex!important;grid-template-columns:auto 1fr!important;align-items:center;gap:8px!important}
 .privacy input{width:auto}
-.contact-form button{justify-self:start;border:0;background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;font-weight:700;cursor:pointer}
+.contact-form button{justify-self:start;border:0;background:var(--ink);color:#fff;padding:11px 18px;border-radius:0;font-weight:700;cursor:pointer}
 
 
 
@@ -165,7 +165,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.04em;ma
   padding:12px 20px;
   background:var(--green);
   color:var(--ink);
-  border-radius:999px;
+  border-radius:0;
   font-size:12px;
   font-weight:900;
   text-transform:uppercase;
