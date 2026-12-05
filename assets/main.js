@@ -18,13 +18,18 @@ document.querySelectorAll('[data-image]').forEach(el=>{
 });
 
 const revealTargets = document.querySelectorAll(
-  '.hero h1, .section .eyebrow, .section h2, .copy-block, .section-heading > p, .service-grid article, .project-card'
+  '.hero h1, .section .eyebrow, .section h2, .copy-block, .section-heading > p, .service-grid article, .project-card, .text-link, .contact-form'
 );
 
-revealTargets.forEach((el,index)=>{
+revealTargets.forEach(el=>{
   el.classList.add('reveal-on-scroll');
-  if(el.matches('.service-grid article, .project-card')){
-    el.classList.add('reveal-delay-' + ((index % 3) + 1));
+
+  if(el.matches('.hero h1, .section h2')){
+    el.classList.add('reveal-primary');
+  }else if(el.matches('.section .eyebrow, .copy-block, .section-heading > p, .text-link')){
+    el.classList.add('reveal-secondary');
+  }else{
+    el.classList.add('reveal-tertiary');
   }
 });
 
