@@ -336,3 +336,31 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.04em;ma
   .topic-hero-copy p,.topic-hero-copy p:first-child{font-size:18px}
   .process-grid{grid-template-columns:1fr}
 }
+
+
+/* Landings temáticas adicionales */
+.architecture-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  border-top:1px solid var(--line);
+  border-left:1px solid var(--line);
+  margin-top:12px;
+}
+.architecture-grid article{
+  min-height:250px;
+  padding:28px;
+  border-right:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.architecture-grid span{
+  display:block;
+  margin-bottom:44px;
+  color:var(--green);
+  font-size:12px;
+  letter-spacing:.08em;
+}
+.architecture-grid h3{margin:0 0 10px;font-size:20px}
+.architecture-grid p{margin:0;color:#60686a;font-size:14px;line-height:1.55}
+@media(max-width:900px){
+  .architecture-grid{grid-template-columns:1fr}
+}
