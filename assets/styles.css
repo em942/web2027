@@ -364,3 +364,15 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.04em;ma
 @media(max-width:900px){
   .architecture-grid{grid-template-columns:1fr}
 }
+
+/* Criterio global de botones rectangulares/cuadrados */
+
+.button-link,
+.contact-form button,
+.baetica-footer-payments a,
+.legal-actions a,
+.legal-actions button{
+  text-transform:uppercase;
+  font-weight:300;
+  letter-spacing:.08em;
+}
