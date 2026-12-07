@@ -674,3 +674,6 @@ h2,
   padding-top:80px;
   padding-bottom:80px;
 }
+.branding-page .section > .section-heading{
+  margin-bottom:0;
+}
