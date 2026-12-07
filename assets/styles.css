@@ -512,7 +512,7 @@ h2,
 
 /* Flecha dinámica común para todos los CTA */
 .button-link::before,
-.contact-form button[type="submit"]::before,
+.contact-form button::before,
 .baetica-footer-payments a::before,
 .legal-actions a::before,
 .legal-actions button::before{
@@ -522,7 +522,7 @@ h2,
   animation:cta-arrow-nudge 1.4s ease-in-out infinite;
 }
 .button-link:hover::before,
-.contact-form button[type="submit"]:hover::before,
+.contact-form button:hover::before,
 .baetica-footer-payments a:hover::before,
 .legal-actions a:hover::before,
 .legal-actions button:hover::before{
@@ -534,7 +534,7 @@ h2,
 }
 @media (prefers-reduced-motion: reduce){
   .button-link::before,
-  .contact-form button[type="submit"]::before,
+  .contact-form button::before,
   .baetica-footer-payments a::before,
   .legal-actions a::before,
   .legal-actions button::before{
@@ -543,8 +543,11 @@ h2,
 }
 
 
-/* Borde blanco exclusivo del CTA Diseño de informes */
-.button-link-reporting:hover{
+/* Borde perimetral común en CTA sobre fondo oscuro */
+.dark .button-link:hover,
+.dark .contact-form button:hover,
+.dark .legal-actions a:hover,
+.dark .legal-actions button:hover{
   box-shadow:inset 0 0 0 1px #fff;
 }
 
