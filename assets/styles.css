@@ -546,3 +546,14 @@ h2,
 #web .button-link{
   margin-top:59px;
 }
+
+
+/* Home: textos secundarios unificados */
+#objetivo .copy-block,
+#proyectos .copy-block,
+#informe360 .copy-block,
+#enfoque .service-grid p,
+#web .service-grid p{
+  font-size:20px;
+  line-height:1.5;
+}
