@@ -472,3 +472,32 @@ h2,
     font-size:3rem;
   }
 }
+
+
+/* Migas de pan en subpáginas */
+.breadcrumbs{
+  background:#fff;
+  border-bottom:1px solid var(--line);
+}
+.breadcrumbs-inner{
+  min-height:44px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-size:11px;
+  line-height:1.2;
+  letter-spacing:.04em;
+  color:var(--muted);
+}
+.breadcrumbs a{
+  color:var(--muted);
+  transition:color .2s ease;
+}
+.breadcrumbs a:hover{color:var(--green)}
+.breadcrumbs-separator{color:#a7adae}
+@media(max-width:640px){
+  .breadcrumbs-inner{
+    min-height:40px;
+    font-size:10px;
+  }
+}
