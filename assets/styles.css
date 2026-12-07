@@ -668,12 +668,12 @@ h2,
 }
 
 
-/* Ritmo vertical piloto: Soporte gráfico y branding */
-.branding-page .topic-hero,
-.branding-page .section{
+/* Ritmo vertical común de sublandings */
+.sublanding-rhythm .topic-hero,
+.sublanding-rhythm .section{
   padding-top:80px;
   padding-bottom:80px;
 }
-.branding-page .section:not(.branding-projects) > .shell.section-heading{
+.sublanding-rhythm .section:not(#proyectos) > .shell.section-heading{
   margin-bottom:0;
 }
