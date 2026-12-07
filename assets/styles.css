@@ -510,14 +510,16 @@ h2,
 }
 
 
-/* Flecha animada CTA Nuestro enfoque */
-#enfoque .button-link::before{
+/* Flecha animada CTA Nuestro enfoque y Proyectos */
+#enfoque .button-link::before,
+#proyectos .button-link::before{
   content:"→";
   display:inline-block;
   margin-right:10px;
   animation:cta-arrow-nudge 1.4s ease-in-out infinite;
 }
-#enfoque .button-link:hover::before{
+#enfoque .button-link:hover::before,
+#proyectos .button-link:hover::before{
   transform:translateX(4px);
 }
 @keyframes cta-arrow-nudge{
@@ -525,7 +527,8 @@ h2,
   50%{transform:translateX(4px)}
 }
 @media (prefers-reduced-motion: reduce){
-  #enfoque .button-link::before{
+  #enfoque .button-link::before,
+  #proyectos .button-link::before{
     animation:none;
   }
 }
