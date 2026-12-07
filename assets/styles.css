@@ -412,19 +412,38 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 }
 
 
-/* Sistema visual compartido: home y subpáginas */
+/* Extensión controlada del estilo de Desarrollo web al resto del proyecto */
+
+/* H1: mismo cuerpo e interlineado que la sublanding Desarrollo web */
+.hero h1,
+.legal-header h1{
+  font-size:clamp(1.65rem,3.45vw,3.6rem);
+  line-height:1.012;
+  letter-spacing:-.015em;
+}
+
+/* H2: mismo cuerpo e interlineado que Desarrollo web */
+h2,
+.legal-content h2{
+  font-size:clamp(1.65rem,3.45vw,3.6rem);
+  line-height:.97;
+  letter-spacing:-.015em;
+}
+
+/* Textos laterales/secundarios: mismo cuerpo y alineación */
 .copy-block,
 .section-heading > p,
-.topic-hero-copy p,
-.topic-hero-copy p:first-child,
-.service-summary p,
-.topic-cta-copy p{
+.light .copy-block,
+.soft .copy-block,
+.light .section-heading > p,
+.soft .section-heading > p{
   font-size:20px;
   line-height:1.5;
   font-weight:400;
   text-align:left;
 }
 
+/* Botones: mismo estado que Desarrollo web */
 .button-link,
 .contact-form button,
 .baetica-footer-payments a,
@@ -446,84 +465,10 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   color:#fff;
 }
 
-
-/* Desarrollo web como sistema maestro para todo el proyecto */
-:root{
-  --master-title-size:clamp(1.65rem,3.45vw,3.6rem);
-  --master-h1-leading:1.012;
-  --master-h2-leading:.97;
-  --master-copy-size:20px;
-  --master-copy-leading:1.5;
-}
-
-.hero h1,
-.topic-hero h1,
-.legal-header h1{
-  font-size:var(--master-title-size);
-  line-height:var(--master-h1-leading);
-  letter-spacing:-.015em;
-}
-
-h2,
-.topic-hero ~ .section h2,
-.legal-content h2{
-  font-size:var(--master-title-size);
-  line-height:var(--master-h2-leading);
-  letter-spacing:-.015em;
-}
-
-.copy-block,
-.section-heading > p,
-.topic-hero-copy p,
-.topic-hero-copy p:first-child,
-.service-summary p,
-.topic-cta-copy p,
-.legal-content p,
-.legal-content li{
-  font-size:var(--master-copy-size);
-  line-height:var(--master-copy-leading);
-  font-weight:400;
-  text-align:left;
-}
-
-.button-link,
-.contact-form button,
-.baetica-footer-payments a,
-.legal-actions a,
-.legal-actions button{
-  background:var(--green);
-  color:var(--ink);
-  text-transform:uppercase;
-  font-weight:500;
-  letter-spacing:.08em;
-}
-
-.button-link:hover,
-.contact-form button:hover,
-.baetica-footer-payments a:hover,
-.legal-actions a:hover,
-.legal-actions button:hover{
-  background:var(--ink);
-  color:#fff;
-}
-
+/* En móvil, los H1 siguen el mismo criterio que Desarrollo web */
 @media(max-width:640px){
   .hero h1,
-  .topic-hero h1,
-  .legal-header h1,
-  h2,
-  .topic-hero ~ .section h2,
-  .legal-content h2{
-    font-size:clamp(1.65rem,8vw,2.4rem);
-  }
-  .copy-block,
-  .section-heading > p,
-  .topic-hero-copy p,
-  .topic-hero-copy p:first-child,
-  .service-summary p,
-  .topic-cta-copy p,
-  .legal-content p,
-  .legal-content li{
-    font-size:18px;
+  .legal-header h1{
+    font-size:3rem;
   }
 }
