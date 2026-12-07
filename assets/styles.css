@@ -478,7 +478,6 @@ h2,
 /* Migas de pan en subpáginas */
 .breadcrumbs{
   background:#fff;
-  border-bottom:1px solid var(--line);
 }
 .breadcrumbs-inner{
   min-height:44px;
