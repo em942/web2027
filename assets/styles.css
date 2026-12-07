@@ -343,7 +343,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 }
 
 
-/* Textos a la derecha de H1/H2 en sublandings: cuerpo unificado */
+/* Textos a la derecha de H1/H2 en sublandings: cuerpo y alineación unificados */
 .topic-hero-copy p,
 .topic-hero-copy p:first-child,
 .topic-hero ~ .section .section-heading > p,
@@ -351,6 +351,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .topic-hero ~ .section .topic-cta-copy p{
   font-size:20px;
   line-height:1.5;
+  text-align:left;
 }
 
 /* Botones en sublandings: verde en reposo, azul oscuro en hover */
