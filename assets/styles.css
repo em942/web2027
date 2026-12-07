@@ -509,18 +509,22 @@ h2,
 }
 
 
-/* Flecha animada CTA Nuestro enfoque, Proyectos y Desarrollo web */
-#enfoque .button-link::before,
-#proyectos .button-link::before,
-#web .button-link::before{
+/* Flecha dinámica común para todos los CTA */
+.button-link::before,
+.contact-form button[type="submit"]::before,
+.baetica-footer-payments a::before,
+.legal-actions a::before,
+.legal-actions button::before{
   content:"→";
   display:inline-block;
   margin-right:10px;
   animation:cta-arrow-nudge 1.4s ease-in-out infinite;
 }
-#enfoque .button-link:hover::before,
-#proyectos .button-link:hover::before,
-#web .button-link:hover::before{
+.button-link:hover::before,
+.contact-form button[type="submit"]:hover::before,
+.baetica-footer-payments a:hover::before,
+.legal-actions a:hover::before,
+.legal-actions button:hover::before{
   transform:translateX(4px);
 }
 @keyframes cta-arrow-nudge{
@@ -528,9 +532,11 @@ h2,
   50%{transform:translateX(4px)}
 }
 @media (prefers-reduced-motion: reduce){
-  #enfoque .button-link::before,
-  #proyectos .button-link::before,
-  #web .button-link::before{
+  .button-link::before,
+  .contact-form button[type="submit"]::before,
+  .baetica-footer-payments a::before,
+  .legal-actions a::before,
+  .legal-actions button::before{
     animation:none;
   }
 }
