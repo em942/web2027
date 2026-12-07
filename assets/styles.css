@@ -407,6 +407,6 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .legal-actions a,
 .legal-actions button{
   text-transform:uppercase;
-  font-weight:400;
+  font-weight:500;
   letter-spacing:.08em;
 }
