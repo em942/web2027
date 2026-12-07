@@ -509,16 +509,18 @@ h2,
 }
 
 
-/* Flecha animada CTA Nuestro enfoque y Proyectos */
+/* Flecha animada CTA Nuestro enfoque, Proyectos y Desarrollo web */
 #enfoque .button-link::before,
-#proyectos .button-link::before{
+#proyectos .button-link::before,
+#web .button-link::before{
   content:"→";
   display:inline-block;
   margin-right:10px;
   animation:cta-arrow-nudge 1.4s ease-in-out infinite;
 }
 #enfoque .button-link:hover::before,
-#proyectos .button-link:hover::before{
+#proyectos .button-link:hover::before,
+#web .button-link:hover::before{
   transform:translateX(4px);
 }
 @keyframes cta-arrow-nudge{
@@ -527,7 +529,8 @@ h2,
 }
 @media (prefers-reduced-motion: reduce){
   #enfoque .button-link::before,
-  #proyectos .button-link::before{
+  #proyectos .button-link::before,
+  #web .button-link::before{
     animation:none;
   }
 }
@@ -536,4 +539,10 @@ h2,
 /* Borde blanco exclusivo del CTA Diseño de informes */
 .button-link-reporting:hover{
   box-shadow:inset 0 0 0 1px #fff;
+}
+
+
+/* Ajuste específico CTA Desarrollo web */
+#web .button-link{
+  margin-top:59px;
 }
