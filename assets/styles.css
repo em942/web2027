@@ -340,6 +340,18 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 }
 
 
+/* Botones en sublandings: verde en reposo, azul oscuro en hover */
+.topic-hero .button-link,
+.topic-hero ~ .section .button-link{
+  background:var(--green);
+  color:var(--ink);
+}
+.topic-hero .button-link:hover,
+.topic-hero ~ .section .button-link:hover{
+  background:var(--ink);
+  color:#fff;
+}
+
 /* Titulares de sección en landings secundarias: 25% más pequeños */
 .topic-hero ~ .section h2{
   font-size:clamp(1.65rem,3.45vw,3.6rem);
