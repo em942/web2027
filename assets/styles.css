@@ -507,3 +507,24 @@ h2,
 #enfoque .button-link{
   margin-top:59px;
 }
+
+
+/* Flecha animada CTA Nuestro enfoque */
+#enfoque .button-link::before{
+  content:"→";
+  display:inline-block;
+  margin-right:10px;
+  animation:cta-arrow-nudge 1.4s ease-in-out infinite;
+}
+#enfoque .button-link:hover::before{
+  transform:translateX(4px);
+}
+@keyframes cta-arrow-nudge{
+  0%,100%{transform:translateX(0)}
+  50%{transform:translateX(4px)}
+}
+@media (prefers-reduced-motion: reduce){
+  #enfoque .button-link::before{
+    animation:none;
+  }
+}
