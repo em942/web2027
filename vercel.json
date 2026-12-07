@@ -1,11 +1,72 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
-    { "source": "/branding", "destination": "/comunicacion-grafica/", "statusCode": 301 },
-    { "source": "/branding/", "destination": "/comunicacion-grafica/", "statusCode": 301 },
-    { "source": "/contacto", "destination": "/#contacto", "statusCode": 301 },
-    { "source": "/contacto/", "destination": "/#contacto", "statusCode": 301 },
-    { "source": "/nosotros", "destination": "/#objetivo", "statusCode": 301 },
-    { "source": "/nosotros/", "destination": "/#objetivo", "statusCode": 301 }
+    {
+      "source": "/desarrollo-web/index.html",
+      "destination": "/desarrollo-web/",
+      "statusCode": 301
+    },
+    {
+      "source": "/comunicacion-grafica/index.html",
+      "destination": "/comunicacion-grafica/",
+      "statusCode": 301
+    },
+    {
+      "source": "/publicaciones/index.html",
+      "destination": "/publicaciones/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/branding",
+      "destination": "/comunicacion-grafica/",
+      "statusCode": 301
+    },
+    {
+      "source": "/branding/",
+      "destination": "/comunicacion-grafica/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contacto",
+      "destination": "/#contacto",
+      "statusCode": 301
+    },
+    {
+      "source": "/contacto/",
+      "destination": "/#contacto",
+      "statusCode": 301
+    },
+    {
+      "source": "/nosotros",
+      "destination": "/#objetivo",
+      "statusCode": 301
+    },
+    {
+      "source": "/nosotros/",
+      "destination": "/#objetivo",
+      "statusCode": 301
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "missing": [
+        {
+          "type": "host",
+          "value": "baetica.com"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
   ]
 }
