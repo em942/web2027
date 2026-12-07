@@ -677,3 +677,9 @@ h2,
 .sublanding-rhythm .section:not(#proyectos) > .shell.section-heading{
   margin-bottom:0;
 }
+
+
+/* Subpáginas: sin línea entre header y migas */
+.subpage .site-header{
+  border-bottom:0;
+}
