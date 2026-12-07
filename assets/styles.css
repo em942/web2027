@@ -410,3 +410,38 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   font-weight:500;
   letter-spacing:.08em;
 }
+
+
+/* Sistema visual compartido: home y subpáginas */
+.copy-block,
+.section-heading > p,
+.topic-hero-copy p,
+.topic-hero-copy p:first-child,
+.service-summary p,
+.topic-cta-copy p{
+  font-size:20px;
+  line-height:1.5;
+  font-weight:400;
+  text-align:left;
+}
+
+.button-link,
+.contact-form button,
+.baetica-footer-payments a,
+.legal-actions a,
+.legal-actions button{
+  background:var(--green);
+  color:var(--ink);
+  text-transform:uppercase;
+  font-weight:500;
+  letter-spacing:.08em;
+}
+
+.button-link:hover,
+.contact-form button:hover,
+.baetica-footer-payments a:hover,
+.legal-actions a:hover,
+.legal-actions button:hover{
+  background:var(--ink);
+  color:#fff;
+}
