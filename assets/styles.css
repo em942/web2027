@@ -292,7 +292,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   line-height:1.05;letter-spacing:-.025em;
 }
 .legal-content h3{margin:32px 0 10px;font-size:18px}
-.legal-content p,.legal-content li{font-size:16px;line-height:1.7;color:#394346}
+.legal-content p,.legal-content li{font-size:18px;line-height:1.6;color:#394346}
 .legal-content ul{padding-left:20px}
 .legal-content a{text-decoration:underline;text-underline-offset:2px}
 .legal-table-wrap{overflow-x:auto;margin:24px 0}
@@ -350,7 +350,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .topic-hero ~ .section .section-heading > p,
 .topic-hero ~ .section .service-summary p,
 .topic-hero ~ .section .topic-cta-copy p{
-  font-size:20px;
+  font-size:18px;
   line-height:1.5;
   text-align:left;
 }
@@ -560,15 +560,15 @@ h2,
 #informe360 .copy-block,
 #enfoque .service-grid p,
 #web .service-grid p{
-  font-size:20px;
+  font-size:18px;
   line-height:1.5;
 }
 
 
-/* Sublandings: textos de contenido unificados a 20px */
+/* Sublandings: textos de contenido unificados a 18px */
 .topic-hero-copy p,
 .topic-hero ~ .section p:not(.eyebrow){
-  font-size:20px;
+  font-size:18px;
   line-height:1.5;
 }
 
