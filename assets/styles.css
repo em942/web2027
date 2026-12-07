@@ -617,15 +617,9 @@ h2,
   display:flex;
   flex-direction:column;
   align-items:center;
-  gap:6px;
-  padding:8px 10px 7px;
-  color:var(--ink);
-  background:rgba(255,255,255,.88);
-  border:1px solid rgba(0,28,40,.16);
-  backdrop-filter:blur(8px);
-  -webkit-backdrop-filter:blur(8px);
-  box-shadow:0 6px 18px rgba(0,28,40,.08);
-  opacity:1;
+  gap:8px;
+  color:var(--green);
+  opacity:.88;
   transition:opacity .28s ease,transform .28s ease;
   pointer-events:none;
 }
@@ -633,39 +627,41 @@ h2,
   opacity:0;
   transform:translate(-50%,8px);
 }
-.scroll-hint-mouse{
-  position:relative;
-  display:block;
-  width:20px;
-  height:31px;
-  border:1.5px solid currentColor;
-  border-radius:12px;
-}
-.scroll-hint-wheel{
-  position:absolute;
-  top:6px;
-  left:50%;
-  width:2px;
-  height:6px;
-  border-radius:2px;
-  background:var(--green);
-  transform:translateX(-50%);
-  animation:scroll-wheel 1.45s ease-in-out infinite;
-}
 .scroll-hint-label{
-  font-size:9px;
+  font-size:8px;
   line-height:1;
-  letter-spacing:.14em;
+  letter-spacing:.18em;
   font-weight:600;
 }
-@keyframes scroll-wheel{
-  0%{opacity:0;transform:translate(-50%,0)}
-  30%{opacity:1}
-  75%{opacity:1}
-  100%{opacity:0;transform:translate(-50%,8px)}
+.scroll-hint-line{
+  position:relative;
+  display:block;
+  width:1px;
+  height:34px;
+  background:rgba(155,197,61,.32);
+  overflow:hidden;
+}
+.scroll-hint-runner{
+  position:absolute;
+  top:-10px;
+  left:0;
+  width:1px;
+  height:10px;
+  background:var(--green);
+  animation:scroll-line 1.65s cubic-bezier(.45,0,.25,1) infinite;
+}
+@keyframes scroll-line{
+  0%{transform:translateY(0);opacity:0}
+  18%{opacity:1}
+  78%{opacity:1}
+  100%{transform:translateY(44px);opacity:0}
 }
 @media (prefers-reduced-motion: reduce){
-  .scroll-hint-wheel{animation:none}
+  .scroll-hint-runner{
+    animation:none;
+    top:0;
+    height:12px;
+  }
 }
 @media (pointer:coarse),(max-width:900px){
   .scroll-hint{display:none}
