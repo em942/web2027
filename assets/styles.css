@@ -565,3 +565,37 @@ h2,
   font-size:20px;
   line-height:1.5;
 }
+
+
+/* Portfolio Soporte gráfico y branding */
+.branding-projects .section-heading{
+  margin-bottom:42px;
+}
+.branding-projects-grid{
+  gap:44px 30px;
+}
+.branding-projects .project-media{
+  aspect-ratio:4/3;
+}
+.branding-projects .project-media-grancity{
+  background-position:center 46%;
+}
+.branding-projects .project-card h3{
+  margin-top:14px;
+  font-size:17px;
+  font-weight:500;
+}
+.branding-projects .project-meta{
+  margin:5px 0 0;
+  font-size:14px;
+  line-height:1.45;
+  color:#737b7d;
+}
+@media(max-width:640px){
+  .branding-projects-grid{
+    gap:34px;
+  }
+  .branding-projects .project-media{
+    aspect-ratio:4/3;
+  }
+}
