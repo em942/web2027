@@ -128,8 +128,9 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   grid-template-columns:1.55fr .55fr .75fr 1.15fr .85fr;
   gap:34px;
   align-items:center;
-  padding-top:54px;
+  padding-top:40px;
   padding-bottom:40px;
+  border-top:1px solid var(--line);
 }
 .footer-logo{display:inline-flex;align-items:center}
 .footer-logo img{display:block;width:156px;height:auto}
@@ -206,7 +207,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   .baetica-footer-main{
     grid-template-columns:1fr;
     gap:22px;
-    padding-top:42px;
+    padding-top:40px;
     padding-bottom:32px;
   }
   .baetica-footer-bar-inner{
