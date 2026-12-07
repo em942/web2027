@@ -666,3 +666,11 @@ h2,
 @media (pointer:coarse),(max-width:900px){
   .scroll-hint{display:none}
 }
+
+
+/* Ritmo vertical piloto: Soporte gráfico y branding */
+.branding-page .topic-hero,
+.branding-page .section{
+  padding-top:80px;
+  padding-bottom:80px;
+}
