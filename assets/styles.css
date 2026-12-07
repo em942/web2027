@@ -674,6 +674,6 @@ h2,
   padding-top:80px;
   padding-bottom:80px;
 }
-.branding-page .section > .section-heading{
+.branding-page .section:not(.branding-projects) > .shell.section-heading{
   margin-bottom:0;
 }
