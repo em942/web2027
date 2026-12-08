@@ -699,3 +699,15 @@ h2,
   line-height:1.15;
   letter-spacing:-.015em;
 }
+
+
+/* Entrada home: Soporte gráfico y branding */
+.support-branding-home .approach-lead h2{
+  color:var(--ink);
+}
+.support-branding-home .service-grid p{
+  color:#394346;
+}
+.support-branding-home .button-link{
+  margin-top:59px;
+}
