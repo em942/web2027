@@ -17,7 +17,43 @@ a{color:inherit;text-decoration:none}
 .brand{display:inline-flex;align-items:center}.brand img{display:block;width:112px;height:auto}
 .site-nav{display:flex;gap:22px;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
 .site-nav a:hover,.text-link:hover,.project-card a:hover{color:var(--green)}
-.menu-toggle{display:none;border:0;background:none;font:inherit}
+.menu-toggle{
+  display:none;
+  width:42px;
+  height:42px;
+  padding:0;
+  border:0;
+  background:transparent;
+  color:var(--ink);
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+}
+.menu-toggle-icon{
+  width:22px;
+  height:16px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.menu-toggle-icon span{
+  display:block;
+  width:100%;
+  height:1.5px;
+  background:currentColor;
+  transition:transform .24s ease,opacity .18s ease;
+  transform-origin:center;
+}
+.menu-toggle[aria-expanded="true"] .menu-toggle-icon span:nth-child(1){
+  transform:translateY(7.25px) rotate(45deg);
+}
+.menu-toggle[aria-expanded="true"] .menu-toggle-icon span:nth-child(2){
+  opacity:0;
+  transform:scaleX(.35);
+}
+.menu-toggle[aria-expanded="true"] .menu-toggle-icon span:nth-child(3){
+  transform:translateY(-7.25px) rotate(-45deg);
+}
 .hero{position:relative;min-height:calc(100vh - 64px);display:flex;align-items:flex-end;overflow:hidden;background:#1f2729}
 .hero-media,.hero-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero-fallback{z-index:0}.hero-media{z-index:1}
 .hero-fallback{background:linear-gradient(135deg,#495055,#1a2225)}
@@ -73,7 +109,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 
 @media(max-width:900px){
   .site-nav{display:none;position:absolute;top:64px;left:0;right:0;background:white;padding:22px 24px;flex-direction:column;border-bottom:1px solid #ddd}
-  .site-nav.open{display:flex}.menu-toggle{display:block}
+  .site-nav.open{display:flex}.menu-toggle{display:inline-flex}
   .hero{min-height:calc(100vh - 64px)}.hero-content{padding-bottom:40px}
   .two-col,.approach-grid{grid-template-columns:1fr;gap:36px}
   .copy-block,.section-heading>p{padding-top:0}
