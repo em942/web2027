@@ -50,6 +50,36 @@
       "source": "/nosotros/",
       "destination": "/#objetivo",
       "statusCode": 301
+    },
+    {
+      "source": "/servicios-it",
+      "destination": "/desarrollo-web/",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios-it/",
+      "destination": "/desarrollo-web/",
+      "statusCode": 301
+    },
+    {
+      "source": "/aviso-legal",
+      "destination": "/aviso-legal.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/aviso-legal/",
+      "destination": "/aviso-legal.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/politica-privacidad-cookies",
+      "destination": "/politica-privacidad-cookies.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/politica-privacidad-cookies/",
+      "destination": "/politica-privacidad-cookies.html",
+      "statusCode": 301
     }
   ],
   "headers": [
