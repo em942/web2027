@@ -576,6 +576,7 @@ h2,
 #web .button-link,
 .support-branding-home .button-link{
   padding-block:calc(15px + .125lh);
+  border-radius:999px;
 }
 
 #proyectos .project-card > a:not(.project-card-link){
