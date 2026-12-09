@@ -101,7 +101,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .contact-form textarea{resize:vertical}
 .privacy{display:flex!important;grid-template-columns:auto 1fr!important;align-items:center;gap:8px!important}
 .privacy input{width:auto}
-.contact-form button{justify-self:start;border:0;background:var(--ink);color:#fff;padding:11px 18px;border-radius:0;font-weight:400;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.contact-form button{justify-self:start;border:0;background:var(--ink);color:#fff;padding:11px 18px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
 
 
 
@@ -152,9 +152,9 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   }
 }
 
-.hero-scrollcue{position:absolute;right:28px;bottom:28px;z-index:4;color:#fff;font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.72}
+.hero-scrollcue{position:absolute;right:28px;bottom:58px;z-index:4;color:#fff;font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.72}
 .hero-scrollcue::after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.55);margin:10px auto 0}
-@media(max-width:640px){.hero-scrollcue{right:16px;bottom:18px}}
+@media(max-width:640px){.hero-scrollcue{right:16px;bottom:48px}}
 
 
 /* Footer inspirado en baetica.com */
@@ -205,7 +205,6 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   padding:12px 20px;
   background:var(--green);
   color:var(--ink);
-  border-radius:0;
   font-size:12px;
   font-weight:400;
   letter-spacing:.08em;
@@ -437,18 +436,39 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   .architecture-grid{grid-template-columns:1fr}
 }
 
-/* Criterio global de botones rectangulares/cuadrados */
+/* Bordes compartidos de botones y enlaces de acción */
+:root{--button-radius:999px}
 
 .button-link,
 .contact-form button,
 .baetica-footer-payments a,
 .legal-actions a,
-.legal-actions button{
-  text-transform:uppercase;
-  font-weight:500;
-  letter-spacing:.08em;
+.legal-actions button,
+.menu-toggle,
+.hero-scrollcue,
+.project-card > a:not(.project-card-link),
+.legal-back,
+.baetica-footer-bar-inner > a{
+  border-radius:var(--button-radius);
 }
 
+.hero-scrollcue,
+.project-card > a:not(.project-card-link),
+.legal-back,
+.baetica-footer-bar-inner > a{
+  display:inline-block;
+  padding:.45em .9em;
+  border:1px solid currentColor;
+  text-align:center;
+}
+
+.hero-scrollcue::after{
+  position:absolute;
+  top:100%;
+  left:50%;
+  margin:4px 0 0;
+  pointer-events:none;
+}
 
 /* Extensión controlada del estilo de Desarrollo web al resto del proyecto */
 
