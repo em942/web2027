@@ -112,3 +112,16 @@ if(canShowScrollHint){
   updateScrollHint();
   window.addEventListener('scroll',updateScrollHint,{passive:true});
 }
+
+const projectAnimation = document.querySelector('[data-project-animation]');
+if (projectAnimation) {
+  const image = projectAnimation.closest('.project-card').querySelector('picture img');
+  let replayCount = 0;
+  projectAnimation.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const animation = new URL(projectAnimation.href);
+    animation.searchParams.set('play', String(++replayCount));
+    image.src = animation.href;
+  });
+}
