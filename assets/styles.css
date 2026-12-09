@@ -578,7 +578,11 @@ h2,
   padding-block:calc(15px + .125lh);
 }
 
-.project-card > a:not(.project-card-link){border:0}
+#proyectos .project-card > a:not(.project-card-link){
+  border:0;
+  padding-inline:0;
+  text-align:left;
+}
 
 /* Ajuste específico CTA Informe 360º */
 #informe360 .button-link{
