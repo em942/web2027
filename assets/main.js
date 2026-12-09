@@ -113,21 +113,28 @@ if(canShowScrollHint){
   window.addEventListener('scroll',updateScrollHint,{passive:true});
 }
 
-document.querySelectorAll('img[data-hover-animation]').forEach(hoverImage => {
-  const pointer = window.matchMedia('(any-hover: hover) and (prefers-reduced-motion: no-preference)');
-  const poster = hoverImage.src;
+const animatedProjects = document.querySelectorAll('img[data-viewport-animation]');
+if (animatedProjects.length && 'IntersectionObserver' in window) {
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const posters = new Map(Array.from(animatedProjects, image => [image, image.src]));
 
-  hoverImage.addEventListener('pointerenter', event => {
-    if (event.pointerType === 'mouse' && pointer.matches) {
-      hoverImage.src = hoverImage.dataset.hoverAnimation;
-    }
-  });
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(({ target, isIntersecting, intersectionRatio }) => {
+      const visible = isIntersecting && intersectionRatio >= .4;
+      target.src = visible && !reducedMotion.matches
+        ? target.dataset.viewportAnimation
+        : posters.get(target);
+    });
+  }, { threshold: .4 });
 
-  hoverImage.addEventListener('pointerleave', () => {
-    hoverImage.src = poster;
-  });
+  const updateAnimations = () => {
+    observer.disconnect();
+    posters.forEach((poster, image) => {
+      image.src = poster;
+      if (!reducedMotion.matches) observer.observe(image);
+    });
+  };
 
-  pointer.addEventListener('change', () => {
-    if (!pointer.matches) hoverImage.src = poster;
-  });
-});
+  reducedMotion.addEventListener('change', updateAnimations);
+  updateAnimations();
+}
