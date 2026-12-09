@@ -113,28 +113,13 @@ if(canShowScrollHint){
   window.addEventListener('scroll',updateScrollHint,{passive:true});
 }
 
-const animatedProjects = document.querySelectorAll('img[data-viewport-animation]');
-if (animatedProjects.length && 'IntersectionObserver' in window) {
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const posters = new Map(Array.from(animatedProjects, image => [image, image.src]));
+document.querySelectorAll('.project-animation-button').forEach(button => {
+  const image = button.closest('.project-card').querySelector('[data-project-animation]');
+  let playCount = 0;
 
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(({ target, isIntersecting, intersectionRatio }) => {
-      const visible = isIntersecting && intersectionRatio >= .4;
-      target.src = visible && !reducedMotion.matches
-        ? target.dataset.viewportAnimation
-        : posters.get(target);
-    });
-  }, { threshold: .4 });
-
-  const updateAnimations = () => {
-    observer.disconnect();
-    posters.forEach((poster, image) => {
-      image.src = poster;
-      if (!reducedMotion.matches) observer.observe(image);
-    });
-  };
-
-  reducedMotion.addEventListener('change', updateAnimations);
-  updateAnimations();
-}
+  button.addEventListener('click', () => {
+    const animation = new URL(image.dataset.projectAnimation, document.baseURI);
+    animation.searchParams.set('play', String(++playCount));
+    image.src = animation.href;
+  });
+});

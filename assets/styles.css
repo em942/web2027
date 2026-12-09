@@ -86,7 +86,18 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .project-media.placeholder::after{content:"";display:block;width:100%;height:100%;background:linear-gradient(135deg,#e7e7e4,#d6d7d4)}
 .project-card h3{margin:12px 0 2px;font-size:15px;font-weight:400}
 .project-card .project-card-link{display:block;color:inherit;font-size:inherit;font-weight:inherit}
-.project-card a{font-size:12px;color:var(--green);font-weight:700}
+.project-card a,
+.project-animation-button{font-size:12px;color:var(--green);font-weight:700}
+.project-animation-button{
+  display:block;
+  margin-top:5px;
+  padding:.45em 0;
+  border:0;
+  background:none;
+  font-family:inherit;
+  text-align:left;
+  cursor:pointer;
+}
 .orbit{position:relative;margin:20px auto 0;width:min(760px,85vw);aspect-ratio:1/1;border:1px solid #cfd2cf;border-radius:50%}
 .orbit::before,.orbit::after{content:"";position:absolute;inset:15%;border:1px solid #dfe1de;border-radius:50%}
 .orbit::after{inset:32%}
