@@ -668,6 +668,13 @@ h2,
 .branding-projects .project-media{
   aspect-ratio:4/3;
 }
+.branding-projects picture.project-media{
+  display:block;
+}
+.branding-projects picture.project-media img{
+  width:100%;
+  height:auto;
+}
 .branding-projects .project-media-grancity{
   background-position:center 46%;
 }
