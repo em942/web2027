@@ -671,6 +671,9 @@ h2,
 .branding-projects picture.project-media{
   display:block;
 }
+.branding-projects picture.project-media::before{
+  content:none;
+}
 .branding-projects picture.project-media img{
   width:100%;
   height:auto;
