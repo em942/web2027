@@ -479,6 +479,10 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   text-align:center;
 }
 
+.baetica-footer-bar-inner > a{
+  border:0;
+}
+
 .hero-scrollcue::after{
   position:absolute;
   top:100%;
