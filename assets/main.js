@@ -113,8 +113,7 @@ if(canShowScrollHint){
   window.addEventListener('scroll',updateScrollHint,{passive:true});
 }
 
-const hoverImage = document.querySelector('img[data-hover-animation]');
-if (hoverImage) {
+document.querySelectorAll('img[data-hover-animation]').forEach(hoverImage => {
   const pointer = window.matchMedia('(any-hover: hover) and (prefers-reduced-motion: no-preference)');
   const poster = hoverImage.src;
 
@@ -131,4 +130,4 @@ if (hoverImage) {
   pointer.addEventListener('change', () => {
     if (!pointer.matches) hoverImage.src = poster;
   });
-}
+});
