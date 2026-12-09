@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 462">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: RalewayRoman-ExtraBold, Raleway;
+        font-size: 25px;
+        font-variation-settings: 'wght' 800;
+      }
+
+      .cls-1, .cls-2 {
+        font-weight: 700;
+      }
+
+      .cls-3 {
+        font-family: Lato-Regular, Lato;
+        font-size: 18px;
+      }
+
+      .cls-4 {
+        letter-spacing: 0em;
+      }
+
+      .cls-5 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        fill: #fff;
+      }
+
+      .cls-7 {
+        stroke: #95c11f;
+      }
+
+      .cls-7, .cls-8 {
+        stroke-width: 2px;
+      }
+
+      .cls-7, .cls-8, .cls-9 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-10 {
+        letter-spacing: 0em;
+      }
+
+      .cls-2 {
+        font-family: Lato-Bold, Lato;
+        font-size: 16px;
+      }
+
+      .cls-8 {
+        stroke: #1d1d1b;
+      }
+
+      .cls-9 {
+        stroke: #000;
+        stroke-width: 1.5px;
+      }
+
+      .cls-11 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-12 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-13 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-14 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-15 {
+        letter-spacing: 0em;
+      }
+
+      .cls-16 {
+        letter-spacing: 0em;
+      }
+
+      .cls-17 {
+        letter-spacing: 0em;
+      }
+
+      .cls-18 {
+        letter-spacing: 0em;
+      }
+
+      .cls-19 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-20 {
+        letter-spacing: 0em;
+      }
+
+      .cls-21 {
+        letter-spacing: 0em;
+      }
+
+      .cls-22 {
+        letter-spacing: 0em;
+      }
+
+      .cls-23 {
+        letter-spacing: 0em;
+      }
+
+      .cls-24 {
+        letter-spacing: 0em;
+      }
+
+      .cls-25 {
+        letter-spacing: 0em;
+      }
+
+      .cls-26 {
+        letter-spacing: 0em;
+      }
+    </style>
+  </defs>
+  <path class="cls-6" d="M226.48,15.62v85.22c42.53,1.67,79.62,24.52,101.01,58.3l73.78-42.6.06-.04C366.41,56.2,301.18,15.62,226.48,15.62Z"/>
+  <path class="cls-6" d="M407.07,125.11l-.07.03-74.36,42.94c9.09,17.36,14.23,37.11,14.23,58.06s-5.12,40.6-14.16,57.93l74.29,42.89.14.08c17.17-29.69,26.98-64.15,26.98-100.9S424.28,154.83,407.07,125.11Z"/>
+  <path class="cls-6" d="M401.27,335.57l-73.7-42.56c-21.38,33.85-58.5,56.75-101.09,58.43v85.21c74.76,0,140.02-40.63,174.92-101L401.27,335.57Z"/>
+  <path class="cls-6" d="M115.36,293.02l-73.7,42.55-.13.08c34.89,60.37,100.16,101,174.92,101v-85.21C173.86,349.77,136.74,326.86,115.36,293.02Z"/>
+  <path class="cls-6" d="M96.05,226.14c0-20.95,5.15-40.7,14.23-58.07l-74.35-42.93-.07-.03c-17.21,29.72-27.06,64.22-27.06,101.03s9.82,71.21,26.99,100.9l.14-.08,74.28-42.89C101.17,266.74,96.05,247.04,96.05,226.14Z"/>
+  <path class="cls-6" d="M216.45,100.84V15.62c-74.71,0-139.94,40.58-174.85,100.88l.06.04,73.78,42.59C136.83,125.36,173.92,102.51,216.45,100.84Z"/>
+  <text class="cls-2" transform="translate(85.72 113.75)"><tspan class="cls-25" x="0" y="0">A</tspan><tspan x="11.1" y="0">naliza</tspan></text>
+  <text class="cls-2" transform="translate(291.13 114.56)"><tspan class="cls-16" x="0" y="0">E</tspan><tspan class="cls-4" x="9.09" y="0">structu</tspan><tspan class="cls-15" x="59.75" y="0">r</tspan><tspan x="65.62" y="0">a</tspan></text>
+  <text class="cls-2" transform="translate(270.43 400.81)"><tspan class="cls-24" x="0" y="0">P</tspan><tspan class="cls-12" x="9.78" y="0">r</tspan><tspan class="cls-10" x="15.51" y="0">odu</tspan><tspan class="cls-18" x="42.81" y="0">c</tspan><tspan x="50.38" y="0">e</tspan></text>
+  <text class="cls-2" transform="translate(120.68 400)"><tspan class="cls-26" x="0" y="0">P</tspan><tspan x="9.87" y="0">ublica</tspan></text>
+  <text class="cls-2" transform="translate(367.03 256.11)"><tspan class="cls-21" x="0" y="0">D</tspan><tspan x="12.03" y="0">iseña</tspan></text>
+  <text class="cls-2" transform="translate(15.44 256.92)"><tspan class="cls-21" x="0" y="0">D</tspan><tspan x="12.03" y="0">istribu</tspan><tspan class="cls-13" x="57.22" y="0">y</tspan><tspan x="65.4" y="0">e</tspan></text>
+  <text transform="translate(145.37 244.55)"><tspan class="cls-1"><tspan x="0" y="0">I</tspan><tspan class="cls-25" x="7.5" y="0">n</tspan><tspan class="cls-17" x="22.78" y="0">f</tspan><tspan x="32.3" y="0">orme 360º</tspan></tspan><tspan class="cls-3"><tspan class="cls-22" x="9.21" y="27.6">I</tspan><tspan class="cls-23" x="14.11" y="27.6">n</tspan><tspan class="cls-11" x="24.01" y="27.6">f</tspan><tspan class="cls-5" x="30.02" y="27.6">ormación cl</tspan><tspan class="cls-19" x="121.15" y="27.6">a</tspan><tspan class="cls-14" x="129.9" y="27.6">v</tspan><tspan x="138.94" y="27.6">e </tspan></tspan><tspan class="cls-3"><tspan x="19.93" y="49.2">de la </tspan><tspan class="cls-20" x="61.93" y="49.2">c</tspan><tspan x="70.36" y="49.2">ompañía</tspan></tspan></text>
+  <g>
+    <g>
+      <polygon class="cls-8" points="241.51 211.11 200.64 211.11 200.64 158.95 226.72 158.95 241.33 174.09 241.51 211.11"/>
+      <polyline class="cls-8" points="226.72 158.95 226.72 173.92 241.33 174.09"/>
+    </g>
+    <polyline class="cls-8" points="206.14 158.88 206.14 153.45 232.22 153.45 246.82 168.6 247 205.62 241.77 205.62"/>
+    <g>
+      <rect class="cls-7" x="209.46" y="194.95" width="7.74" height="7.99"/>
+      <rect class="cls-7" x="217.2" y="188.2" width="7.74" height="14.74"/>
+      <rect class="cls-7" x="224.94" y="181.66" width="7.74" height="21.28"/>
+    </g>
+  </g>
+  <g>
+    <rect class="cls-9" x="243.51" y="50.68" width="35.08" height="43" rx="1.61" ry="1.61"/>
+    <polygon class="cls-9" points="289.99 89.05 286.69 93.68 283.39 89.05 283.39 60.02 289.99 60.02 289.99 89.05"/>
+    <line class="cls-9" x1="283.39" y1="85.09" x2="289.99" y2="85.09"/>
+    <line class="cls-9" x1="283.39" y1="65.67" x2="289.99" y2="65.67"/>
+    <path class="cls-9" d="M249.6,60.43c2.19,0,2.19,2,4.39,2s2.2-2,4.39-2,2.2,2,4.39,2,2.2-2,4.4-2,2.2,2,4.39,2"/>
+    <path class="cls-9" d="M250.06,71.51c2.2,0,2.2,2,4.39,2s2.2-2,4.4-2,2.19,2,4.39,2,2.2-2,4.39-2,2.2,2,4.4,2"/>
+    <path class="cls-9" d="M272.03,86.09c-2.2,0-2.2-2-4.39-2s-2.2,2-4.4,2-2.19-2-4.39-2-2.2,2-4.39,2-2.2-2-4.4-2"/>
+  </g>
+  <g>
+    <line class="cls-9" x1="47.75" y1="190.04" x2="35.17" y2="199.23"/>
+    <line class="cls-9" x1="58.97" y1="224.42" x2="43.32" y2="224.42"/>
+    <line class="cls-9" x1="67.01" y1="199.2" x2="54.46" y2="190.04"/>
+    <line class="cls-9" x1="69.09" y1="205.67" x2="64.29" y2="220.51"/>
+    <line class="cls-9" x1="37.93" y1="220.53" x2="33.12" y2="205.66"/>
+    <ellipse class="cls-9" cx="51.11" cy="207.44" rx="4.09" ry="4.11"/>
+    <ellipse class="cls-9" cx="51.11" cy="187.7" rx="4.09" ry="4.11"/>
+    <ellipse class="cls-9" cx="31.93" cy="201.73" rx="4.09" ry="4.11"/>
+    <ellipse class="cls-9" cx="70.23" cy="201.73" rx="4.09" ry="4.11"/>
+    <ellipse class="cls-9" cx="63.05" cy="224.42" rx="4.09" ry="4.11"/>
+    <ellipse class="cls-9" cx="39.24" cy="224.42" rx="4.09" ry="4.11"/>
+    <line class="cls-9" x1="35.93" y1="202.59" x2="47.04" y2="207.07"/>
+    <ellipse class="cls-9" cx="51.11" cy="207.44" rx="4.09" ry="4.11"/>
+    <line class="cls-9" x1="66.29" y1="202.59" x2="55.18" y2="207.07"/>
+    <line class="cls-9" x1="41.76" y1="221.19" x2="49.25" y2="211.1"/>
+    <line class="cls-9" x1="60.46" y1="221.19" x2="52.97" y2="211.1"/>
+    <line class="cls-9" x1="51.11" y1="203.33" x2="51.11" y2="191.8"/>
+  </g>
+  <g>
+    <path class="cls-9" d="M389.37,222.82c-.21,0-.41,0-.62,0-10.42,0-21.4-5.66-21.4-16.08s12.02-20.16,22.44-20.16c9.87,0,19.3,6.68,20.27,16.24"/>
+    <circle class="cls-9" cx="377.48" cy="211.01" r="2.88"/>
+    <circle class="cls-9" cx="379.26" cy="199.29" r="3.05"/>
+    <circle class="cls-9" cx="389.99" cy="194.92" r="3.1"/>
+    <circle class="cls-9" cx="400.51" cy="199.29" r="3.07"/>
+    <g>
+      <path class="cls-9" d="M399.46,222.81l-5.68-5.68,14.76-13.55c1.25-1.13,3.17-1.08,4.36.11h0c1.2,1.19,1.24,3.11.11,4.36L399.46,222.81Z"/>
+      <path class="cls-9" d="M393.78,217.13c-7.32-.48-2.01,8.13-6.58,10.01,2.62,4.28,6.84,2.32,12.26-4.33"/>
+    </g>
+    <ellipse class="cls-9" cx="390.32" cy="207.71" rx="4.86" ry="4.53"/>
+  </g>
+  <g>
+    <circle class="cls-9" cx="137.52" cy="71.48" r="17.44"/>
+    <line class="cls-9" x1="154.69" y1="88.65" x2="149.86" y2="83.81"/>
+    <rect class="cls-9" x="155.96" y="86.47" width="7.97" height="14.87" rx="3.52" ry="3.52" transform="translate(-19.55 140.6) rotate(-45)"/>
+    <g>
+      <circle class="cls-9" cx="137.52" cy="71.48" r="9.55"/>
+      <polyline class="cls-9" points="137.52 61.93 137.52 71.67 146.99 72.73"/>
+    </g>
+  </g>
+  <g>
+    <rect class="cls-9" x="280.83" y="344.77" width="35.75" height="35.75" rx="9.28" ry="9.28"/>
+    <path class="cls-9" d="M305.19,360.59l-7.64-4.41c-1.57-.91-3.54.23-3.54,2.05v8.82c0,1.82,1.97,2.96,3.54,2.05l7.64-4.41C306.77,363.78,306.77,361.5,305.19,360.59Z"/>
+  </g>
+  <g>
+    <polygon class="cls-9" points="131.36 355.89 140.26 382.11 144.83 369.36 157.58 364.78 131.36 355.89"/>
+    <g>
+      <line class="cls-9" x1="126.53" y1="351.05" x2="122.28" y2="346.81"/>
+      <line class="cls-9" x1="122.84" y1="358.29" x2="116.91" y2="357.35"/>
+      <line class="cls-9" x1="124.11" y1="366.31" x2="118.76" y2="369.03"/>
+      <line class="cls-9" x1="133.76" y1="347.37" x2="132.82" y2="341.44"/>
+      <line class="cls-9" x1="141.78" y1="348.64" x2="144.5" y2="343.29"/>
+    </g>
+  </g>
+</svg>
