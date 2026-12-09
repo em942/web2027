@@ -476,8 +476,15 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 
 /* Extensión controlada del estilo de Desarrollo web al resto del proyecto */
 
-/* H1: mismo cuerpo e interlineado que la sublanding Desarrollo web */
-.hero h1,
+/* Titular de portada ampliado con interlineado y espaciado relativos */
+.hero h1{
+  font-size:clamp(2.0625rem,4.3125vw,4.5rem);
+  line-height:1.012;
+  letter-spacing:-.015em;
+  overflow-wrap:anywhere;
+}
+
+/* H1 legal: mismo cuerpo e interlineado que Desarrollo web */
 .legal-header h1{
   font-size:clamp(1.65rem,3.45vw,3.6rem);
   line-height:1.012;
@@ -527,9 +534,9 @@ h2,
   color:#fff;
 }
 
-/* En móvil, los H1 siguen el mismo criterio que Desarrollo web */
+/* Ajustes de los H1 en móvil */
 @media(max-width:640px){
-  .hero h1,
+  .hero h1{font-size:3.75rem}
   .legal-header h1{
     font-size:3rem;
   }
@@ -564,7 +571,16 @@ h2,
 }
 
 
-/* Ajuste específico CTA Nuestro enfoque */
+/* Botones de servicio de portada: altura un 25 % mayor */
+#informe360 .button-link,
+#web .button-link,
+.support-branding-home .button-link{
+  padding-block:calc(15px + .125lh);
+}
+
+.project-card > a:not(.project-card-link){border:0}
+
+/* Ajuste específico CTA Informe 360º */
 #informe360 .button-link{
   margin-top:59px;
 }
