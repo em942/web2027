@@ -437,7 +437,10 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 }
 
 /* Bordes compartidos de botones y enlaces de acción */
-:root{--button-radius:999px}
+:root{
+  --button-radius:15px;
+  --compact-button-radius:10px;
+}
 
 .button-link,
 .contact-form button,
@@ -459,6 +462,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   display:inline-block;
   padding:.45em .9em;
   border:1px solid currentColor;
+  border-radius:var(--compact-button-radius);
   text-align:center;
 }
 
