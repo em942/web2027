@@ -833,3 +833,12 @@ h2,
 .support-branding-home .button-link{
   margin-top:59px;
 }
+
+/* Ajusta el titular de Desarrollo web al ancho de su columna. */
+.web-hero-heading{container-type:inline-size}
+.topic-hero .web-hero-title{
+  font-size:min(clamp(1.65rem,3.45vw,3.6rem),7.5cqi);
+}
+@media(max-width:640px){
+  .topic-hero .web-hero-title{font-size:min(3rem,7.5cqi)}
+}
