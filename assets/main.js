@@ -113,15 +113,22 @@ if(canShowScrollHint){
   window.addEventListener('scroll',updateScrollHint,{passive:true});
 }
 
-const projectAnimation = document.querySelector('[data-project-animation]');
-if (projectAnimation) {
-  const image = projectAnimation.closest('.project-card').querySelector('picture img');
-  let replayCount = 0;
-  projectAnimation.addEventListener('click', event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    const animation = new URL(projectAnimation.href);
-    animation.searchParams.set('play', String(++replayCount));
-    image.src = animation.href;
+const hoverImage = document.querySelector('img[data-hover-animation]');
+if (hoverImage) {
+  const pointer = window.matchMedia('(any-hover: hover) and (prefers-reduced-motion: no-preference)');
+  const poster = hoverImage.src;
+
+  hoverImage.addEventListener('pointerenter', event => {
+    if (event.pointerType === 'mouse' && pointer.matches) {
+      hoverImage.src = hoverImage.dataset.hoverAnimation;
+    }
+  });
+
+  hoverImage.addEventListener('pointerleave', () => {
+    hoverImage.src = poster;
+  });
+
+  pointer.addEventListener('change', () => {
+    if (!pointer.matches) hoverImage.src = poster;
   });
 }
