@@ -99,7 +99,8 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .orbit-item{position:absolute;width:150px;padding:12px;text-align:center;background:var(--soft);border:1px solid #d7dad6;font-size:13px}
 .pos1{top:3%;left:50%;transform:translateX(-50%)}.pos2{top:21%;right:-2%}.pos3{bottom:19%;right:-1%}.pos4{bottom:2%;left:50%;transform:translateX(-50%)}.pos5{bottom:19%;left:-1%}.pos6{top:21%;left:-2%}
 .contact-grid{align-items:start}
-.contact-details{margin-top:20px;font-style:normal}
+.contact-grid > div{align-self:stretch;display:flex;flex-direction:column}
+.contact-details{margin-top:auto;padding-top:20px;font-size:18px;font-style:normal}
 .contact-details a{text-decoration:underline;text-underline-offset:.2em}
 .contact-details a:hover,.contact-details a:focus-visible{color:var(--muted)}
 .contact-form{display:grid;gap:14px}
