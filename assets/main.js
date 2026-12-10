@@ -97,22 +97,6 @@ if(umamiId){
 }
 
 
-/* Ayuda visual de scroll */
-const canShowScrollHint=window.matchMedia('(pointer:fine)').matches && document.documentElement.scrollHeight>window.innerHeight+80;
-if(canShowScrollHint){
-  const scrollHint=document.createElement('div');
-  scrollHint.className='scroll-hint';
-  scrollHint.setAttribute('aria-hidden','true');
-  scrollHint.innerHTML='<span class="scroll-hint-label">SCROLL</span><span class="scroll-hint-line"><span class="scroll-hint-runner"></span></span>';
-  document.body.appendChild(scrollHint);
-
-  const updateScrollHint=()=>{
-    scrollHint.classList.toggle('is-hidden',window.scrollY>40);
-  };
-  updateScrollHint();
-  window.addEventListener('scroll',updateScrollHint,{passive:true});
-}
-
 document.querySelectorAll('.project-animation-button').forEach(button => {
   const image = button.closest('.project-card').querySelector('[data-project-animation]');
   let playCount = 0;
