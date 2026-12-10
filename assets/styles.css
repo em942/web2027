@@ -588,8 +588,7 @@ h2,
   border-radius:999px;
 }
 
-#proyectos .project-card > a:not(.project-card-link),
-#proyectos .project-card .project-card-cta,
+.project-card .project-card-cta,
 .project-card .project-animation-button{
   display:inline-block;
   padding:2px 0 6px;
@@ -598,9 +597,10 @@ h2,
   text-align:left;
   font-size:12px;
   font-weight:400;
+  white-space:nowrap;
 }
-#proyectos .project-card > a:not(.project-card-link):hover,
-#proyectos .project-card > a:not(.project-card-link):focus-visible,
+.project-card a.project-card-cta:hover,
+.project-card a.project-card-cta:focus-visible,
 #proyectos .project-card-link:hover .project-card-cta,
 #proyectos .project-card-link:focus-visible .project-card-cta,
 .project-card .project-animation-button:hover,
@@ -616,6 +616,7 @@ h2,
 
 /* Flecha dinámica común para todos los CTA */
 .project-animation-button::before,
+.project-card-cta::before,
 .button-link::before,
 .contact-form button::before,
 .baetica-footer-payments a::before,
@@ -627,6 +628,7 @@ h2,
   animation:cta-arrow-nudge 1.4s ease-in-out infinite;
 }
 .project-animation-button:hover::before,
+.project-card-cta:hover::before,
 .button-link:hover::before,
 .contact-form button:hover::before,
 .baetica-footer-payments a:hover::before,
@@ -640,6 +642,7 @@ h2,
 }
 @media (prefers-reduced-motion: reduce){
   .project-animation-button::before,
+  .project-card-cta::before,
   .button-link::before,
   .contact-form button::before,
   .baetica-footer-payments a::before,
@@ -712,15 +715,18 @@ h2,
   font-size:17px;
   font-weight:500;
 }
-.branding-projects .project-animation-caption{
+.project-card .project-animation-caption{
   display:flex;
   align-items:baseline;
   flex-wrap:wrap;
   gap:0 8px;
+  margin-top:12px;
+}
+.branding-projects .project-animation-caption{
   margin-top:14px;
 }
-.branding-projects .project-animation-caption h3,
-.branding-projects .project-animation-caption .project-animation-button{
+.project-card .project-animation-caption h3,
+.project-card .project-animation-caption .project-animation-button{
   margin:0;
 }
 .branding-projects .project-meta{
