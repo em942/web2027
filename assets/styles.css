@@ -596,15 +596,20 @@ h2,
   border-radius:999px;
 }
 
-#proyectos .project-card > a:not(.project-card-link){
+#proyectos .project-card > a:not(.project-card-link),
+#proyectos .project-card .project-card-cta{
+  display:inline-block;
+  padding:.45em 0;
+  color:var(--ink);
   border:0;
-  padding-inline:0;
   text-align:left;
   font-size:16px;
   font-weight:400;
 }
 #proyectos .project-card > a:not(.project-card-link):hover,
-#proyectos .project-card > a:not(.project-card-link):focus-visible{
+#proyectos .project-card > a:not(.project-card-link):focus-visible,
+#proyectos .project-card-link:hover .project-card-cta,
+#proyectos .project-card-link:focus-visible .project-card-cta{
   color:var(--muted);
 }
 
