@@ -354,6 +354,8 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 
 /* Landing Publicaciones */
 .topic-hero{padding:110px 0 96px;border-bottom:1px solid var(--line)}
+.topic-hero.web-hero{background:#000}
+.web-hero .topic-hero-copy p{color:inherit}
 .topic-hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:80px;align-items:start}
 .topic-hero h1{margin:0;font-size:clamp(1.65rem,3.45vw,3.6rem);line-height:1.012;letter-spacing:-.015em}
 .topic-hero-copy{padding-top:34px;padding-bottom:0}
