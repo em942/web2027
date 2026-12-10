@@ -600,10 +600,10 @@ h2,
 #proyectos .project-card .project-card-cta{
   display:inline-block;
   padding:.45em 0;
-  color:var(--ink);
+  color:var(--green);
   border:0;
   text-align:left;
-  font-size:16px;
+  font-size:15px;
   font-weight:400;
 }
 #proyectos .project-card > a:not(.project-card-link):hover,
