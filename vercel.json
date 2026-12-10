@@ -8,7 +8,7 @@
     },
     {
       "source": "/comunicacion-grafica/index.html",
-      "destination": "/comunicacion-grafica/",
+      "destination": "/sporte-grafico-y-branding/",
       "statusCode": 301
     },
     {
@@ -23,12 +23,12 @@
     },
     {
       "source": "/branding",
-      "destination": "/comunicacion-grafica/",
+      "destination": "/sporte-grafico-y-branding/",
       "statusCode": 301
     },
     {
       "source": "/branding/",
-      "destination": "/comunicacion-grafica/",
+      "destination": "/sporte-grafico-y-branding/",
       "statusCode": 301
     },
     {
@@ -79,6 +79,21 @@
     {
       "source": "/politica-privacidad-cookies/",
       "destination": "/politica-privacidad-cookies.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/comunicacion-grafica",
+      "destination": "/sporte-grafico-y-branding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/comunicacion-grafica/",
+      "destination": "/sporte-grafico-y-branding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sporte-grafico-y-branding/index.html",
+      "destination": "/sporte-grafico-y-branding/",
       "statusCode": 301
     }
   ],
