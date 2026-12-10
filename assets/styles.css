@@ -600,6 +600,12 @@ h2,
   border:0;
   padding-inline:0;
   text-align:left;
+  font-size:16px;
+  font-weight:400;
+}
+#proyectos .project-card > a:not(.project-card-link):hover,
+#proyectos .project-card > a:not(.project-card-link):focus-visible{
+  color:var(--muted);
 }
 
 /* Ajuste específico CTA Informe 360º */
