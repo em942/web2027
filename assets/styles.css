@@ -75,7 +75,9 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .service-grid h3{margin:0 0 8px;color:var(--green);font-size:16px}
 .service-grid p{margin:0;color:#b9c3c6;font-size:15px}
 .service-summary{padding-top:34px}
-.service-summary p{margin:0;color:#b9c3c6;font-size:18px;line-height:1.6;max-width:680px}
+.topic-hero.web-hero .topic-hero-copy p,
+.service-summary p{color:#b9c3c6}
+.service-summary p{margin:0;font-size:18px;line-height:1.6;max-width:680px}
 .section-heading{margin-bottom:50px}
 .section-heading>p{font-size:20px;color:#5a6264;padding-top:42px}
 .projects-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px 28px}
@@ -355,7 +357,6 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 /* Landing Publicaciones */
 .topic-hero{padding:110px 0 96px;border-bottom:1px solid var(--line)}
 .topic-hero.web-hero{background:#000}
-.topic-hero.web-hero .topic-hero-copy p{color:#fff}
 .topic-hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:80px;align-items:start}
 .topic-hero h1{margin:0;font-size:clamp(1.65rem,3.45vw,3.6rem);line-height:1.012;letter-spacing:-.015em}
 .topic-hero-copy{padding-top:34px;padding-bottom:0}
