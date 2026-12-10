@@ -8,7 +8,7 @@
     },
     {
       "source": "/comunicacion-grafica/index.html",
-      "destination": "/sporte-grafico-y-branding/",
+      "destination": "/soporte-grafico-y-branding/",
       "statusCode": 301
     },
     {
@@ -23,12 +23,12 @@
     },
     {
       "source": "/branding",
-      "destination": "/sporte-grafico-y-branding/",
+      "destination": "/soporte-grafico-y-branding/",
       "statusCode": 301
     },
     {
       "source": "/branding/",
-      "destination": "/sporte-grafico-y-branding/",
+      "destination": "/soporte-grafico-y-branding/",
       "statusCode": 301
     },
     {
@@ -83,17 +83,32 @@
     },
     {
       "source": "/comunicacion-grafica",
-      "destination": "/sporte-grafico-y-branding/",
+      "destination": "/soporte-grafico-y-branding/",
       "statusCode": 301
     },
     {
       "source": "/comunicacion-grafica/",
-      "destination": "/sporte-grafico-y-branding/",
+      "destination": "/soporte-grafico-y-branding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/soporte-grafico-y-branding/index.html",
+      "destination": "/soporte-grafico-y-branding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sporte-grafico-y-branding",
+      "destination": "/soporte-grafico-y-branding/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sporte-grafico-y-branding/",
+      "destination": "/soporte-grafico-y-branding/",
       "statusCode": 301
     },
     {
       "source": "/sporte-grafico-y-branding/index.html",
-      "destination": "/sporte-grafico-y-branding/",
+      "destination": "/soporte-grafico-y-branding/",
       "statusCode": 301
     }
   ],
