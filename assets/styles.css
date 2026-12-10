@@ -844,10 +844,6 @@ h2,
 
 
 /* Entrada home: Soporte gráfico y branding */
-.reports-visualization .service-grid h3,
-.reports-visualization .eyebrow{
-  color:#49671c;
-}
 .reports-visualization .approach-lead h2,
 .support-branding-home .approach-lead h2{
   color:var(--ink);
