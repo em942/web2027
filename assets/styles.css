@@ -674,13 +674,18 @@ h2,
 }
 
 
-/* Home: textos secundarios unificados */
+/* Home: jerarquía tipográfica de textos secundarios */
 #objetivo .copy-block,
 #proyectos .copy-block,
-#informe360 .copy-block,
+#informe360 .section-heading > p{
+  font-size:20px;
+  line-height:1.5;
+}
+
 #enfoque .service-grid p,
+#soporte-grafico .service-grid p,
 #web .service-grid p{
-  font-size:18px;
+  font-size:15px;
   line-height:1.5;
 }
 
