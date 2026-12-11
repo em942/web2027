@@ -95,9 +95,19 @@
   </section>
 
   <section class="section publications-processes" aria-label="Selección de trabajos de visualización en informes corporativos">
-    <div class="publications-vector-banner" role="img" aria-label="Ejemplos de diseño y visualización de información en informes corporativos">
-      <img class="publications-vector-slide publications-vector-slide-a" src="../assets/statkraft_01.svg" alt="" loading="lazy" decoding="async">
-      <img class="publications-vector-slide publications-vector-slide-b" src="../assets/statkraft_02.svg" alt="" loading="lazy" decoding="async">
+    <div class="publications-vector-carousel" data-vector-carousel>
+      <div class="publications-vector-banner" role="group" aria-roledescription="carrusel" aria-label="Ejemplos de diseño y visualización de información en informes corporativos">
+        <img class="publications-vector-slide is-active" src="../assets/statkraft_01.svg" alt="" loading="lazy" decoding="async">
+        <img class="publications-vector-slide" src="../assets/statkraft_02.svg" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="publications-vector-pagination" aria-label="Navegación del banner">
+        <div class="publications-vector-dots"></div>
+        <div class="publications-vector-counter" aria-live="polite">
+          <span class="publications-vector-current">01</span>
+          <span aria-hidden="true"> / </span>
+          <span class="publications-vector-total">02</span>
+        </div>
+      </div>
     </div>
   </section>
 
