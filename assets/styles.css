@@ -804,7 +804,7 @@ h2,
   overflow:hidden;
 }
 .publications-vector-carousel{
-  width:min(1125px,calc(100vw - 48px));
+  width:min(1125px,100vw);
   margin:0 auto;
 }
 .publications-vector-banner{
