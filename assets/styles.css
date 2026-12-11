@@ -968,3 +968,26 @@ h2,
   font-size:15px;
   line-height:1.5;
 }
+
+
+/* Desarrollo web: bloque inicial de posicionamiento */
+.web-intro-statement{
+  background:#fff;
+  color:var(--ink);
+  padding:80px 0;
+}
+.web-intro-statement p{
+  margin:0;
+  font-size:clamp(1.65rem,3.45vw,3.6rem);
+  line-height:1.012;
+  letter-spacing:-.015em;
+  font-weight:400;
+}
+@media(max-width:640px){
+  .web-intro-statement{
+    padding:64px 0;
+  }
+  .web-intro-statement p{
+    font-size:3rem;
+  }
+}
