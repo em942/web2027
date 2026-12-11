@@ -108,13 +108,22 @@ document.querySelectorAll('.project-animation-button').forEach(button => {
   });
 });
 
-/* Publicaciones: carrusel SVG automático con puntos de navegación */
+/* Publicaciones: carrusel SVG automático con puntos y control pausa/play */
 document.querySelectorAll('[data-vector-carousel]').forEach(carousel=>{
   const slides=[...carousel.querySelectorAll('.publications-vector-slide')];
   const dotsHost=carousel.querySelector('.publications-vector-dots');
+  const toggle=carousel.querySelector('.publications-vector-toggle');
   const reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let current=0;
   let timer=null;
+  let userPaused=Boolean(reduceMotion);
+
+  const updateToggle=()=>{
+    if(!toggle) return;
+    toggle.textContent=userPaused?'▶':'Ⅱ';
+    toggle.setAttribute('aria-label',userPaused?'Reproducir carrusel':'Pausar carrusel');
+    toggle.setAttribute('title',userPaused?'Reproducir':'Pausar');
+  };
 
   const dots=slides.map((slide,index)=>{
     const button=document.createElement('button');
@@ -123,7 +132,7 @@ document.querySelectorAll('[data-vector-carousel]').forEach(carousel=>{
     button.setAttribute('aria-label',`Mostrar imagen ${index+1} de ${slides.length}`);
     button.addEventListener('click',()=>{
       show(index);
-      start();
+      if(!userPaused) start();
     });
     dotsHost?.appendChild(button);
     return button;
@@ -148,18 +157,28 @@ document.querySelectorAll('[data-vector-carousel]').forEach(carousel=>{
 
   const start=()=>{
     stop();
-    if(!reduceMotion&&slides.length>1){
+    if(!userPaused&&slides.length>1){
       timer=window.setInterval(()=>show(current+1),4000);
     }
   };
 
+  toggle?.addEventListener('click',()=>{
+    userPaused=!userPaused;
+    updateToggle();
+    if(userPaused) stop();
+    else start();
+  });
+
   carousel.addEventListener('mouseenter',stop);
-  carousel.addEventListener('mouseleave',start);
+  carousel.addEventListener('mouseleave',()=>{
+    if(!userPaused) start();
+  });
   carousel.addEventListener('focusin',stop);
   carousel.addEventListener('focusout',event=>{
-    if(!carousel.contains(event.relatedTarget)) start();
+    if(!carousel.contains(event.relatedTarget)&&!userPaused) start();
   });
 
   show(0);
+  updateToggle();
   start();
 });
