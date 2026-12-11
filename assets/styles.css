@@ -183,8 +183,8 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .footer-logo img{display:block;width:112px;height:auto}
 .baetica-footer-social{display:flex;gap:12px;align-items:center}
 .baetica-footer-social a{
-  width:24px;
-  height:24px;
+  width:12px;
+  height:12px;
   display:grid;
   place-items:center;
   font-size:13px;
@@ -215,7 +215,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .baetica-footer-payments a{
   display:inline-block;
   padding:12px 20px;
-  background:var(--green);
+  background:#aeb3b4;
   color:var(--ink);
   font-size:12px;
   font-weight:400;
@@ -804,7 +804,7 @@ h2,
   overflow:hidden;
 }
 .publications-vector-carousel{
-  width:min(1360px,calc(100vw - 48px));
+  width:min(1125px,calc(100vw - 48px));
   margin:0 auto;
 }
 .publications-vector-banner{
@@ -854,18 +854,18 @@ h2,
 .publications-vector-dot::before{
   content:"";
   position:absolute;
-  width:7px;
-  height:7px;
+  width:4px;
+  height:4px;
   left:50%;
   top:50%;
   transform:translate(-50%,-50%);
-  border:1px solid var(--ink);
+  border:0;
   border-radius:50%;
-  background:transparent;
+  background:#d7d9d8;
   transition:background .2s ease,transform .2s ease;
 }
 .publications-vector-dot.is-active::before{
-  background:var(--ink);
+  background:#8c9294;
   transform:translate(-50%,-50%) scale(1.15);
 }
 .publications-vector-dot:hover::before{
