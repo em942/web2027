@@ -941,3 +941,30 @@ h2,
     transition:none;
   }
 }
+
+
+/* Sistema tipográfico global: 20 / 15 / 16
+   - textos introductorios sin subtítulos verdes: 20
+   - textos descriptivos bajo subtítulo verde: 15
+   - subtítulos verdes de servicio: 16
+*/
+.copy-block p,
+.section-heading > p,
+.topic-hero-copy p,
+.topic-hero-copy p:first-child,
+.service-summary p,
+.topic-cta-copy p{
+  font-size:20px;
+  line-height:1.5;
+}
+
+.service-grid h3,
+.topic-hero ~ .section .service-grid h3{
+  font-size:16px;
+}
+
+.service-grid p,
+.topic-hero ~ .section .service-grid p{
+  font-size:15px;
+  line-height:1.5;
+}
