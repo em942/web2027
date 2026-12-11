@@ -796,16 +796,24 @@ h2,
 /* Ajusta el titular de Desarrollo web al ancho de su columna. */
 
 
-/* Publicaciones: banner vectorial animado, más ancho que la retícula principal */
+/* Publicaciones: dos carruseles vectoriales en paralelo */
 .publications-processes{
   background:#F5F7F6;
   padding-top:56px;
-  padding-bottom:44px;
+  padding-bottom:56px;
   overflow:hidden;
 }
-.publications-vector-carousel{
-  width:min(400px,100vw);
+.publications-vector-grid{
+  width:min(1120px,calc(100% - 48px));
   margin:0 auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:28px;
+  align-items:start;
+}
+.publications-vector-carousel{
+  width:100%;
+  min-width:0;
 }
 .publications-vector-banner{
   position:relative;
@@ -829,13 +837,12 @@ h2,
 @media(max-width:640px){
   .publications-processes{
     padding-top:36px;
-    padding-bottom:30px;
+    padding-bottom:36px;
   }
-  .publications-vector-carousel{
-    width:calc(100vw - 30px);
-  }
-  .publications-vector-pagination{
-    margin-top:8px;
+  .publications-vector-grid{
+    width:calc(100% - 30px);
+    grid-template-columns:1fr;
+    gap:24px;
   }
 }
 @media (prefers-reduced-motion: reduce){
