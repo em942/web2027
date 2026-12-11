@@ -836,13 +836,44 @@ h2,
   opacity:1;
 }
 
+.publications-vector-controls{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:34px;
+  padding:7px 38px 9px;
+}
 .publications-vector-dots{
   display:flex;
   align-items:center;
   justify-content:center;
   gap:6px;
   min-height:16px;
-  margin-top:10px;
+}
+.publications-vector-toggle{
+  appearance:none;
+  position:absolute;
+  right:12px;
+  top:50%;
+  transform:translateY(-50%);
+  width:22px;
+  height:22px;
+  padding:0;
+  border:0;
+  background:transparent;
+  color:#8c9294;
+  font:inherit;
+  font-size:11px;
+  line-height:1;
+  cursor:pointer;
+}
+.publications-vector-toggle:hover{
+  color:#5f6668;
+}
+.publications-vector-toggle:focus-visible{
+  outline:1px solid #8c9294;
+  outline-offset:2px;
 }
 .publications-vector-dot{
   appearance:none;
