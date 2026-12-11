@@ -834,6 +834,49 @@ h2,
 .publications-vector-slide.is-active{
   opacity:1;
 }
+
+.publications-vector-dots{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  min-height:16px;
+  margin-top:10px;
+}
+.publications-vector-dot{
+  appearance:none;
+  width:12px;
+  height:12px;
+  margin:0;
+  padding:0;
+  border:0;
+  background:transparent;
+  position:relative;
+  cursor:pointer;
+}
+.publications-vector-dot::before{
+  content:"";
+  position:absolute;
+  width:4px;
+  height:4px;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+  background:#d7d9d8;
+  transition:background .2s ease,transform .2s ease;
+}
+.publications-vector-dot.is-active::before{
+  background:#8c9294;
+  transform:translate(-50%,-50%) scale(1.15);
+}
+.publications-vector-dot:hover::before{
+  background:#aeb3b4;
+}
+.publications-vector-dot:focus-visible{
+  outline:1px solid #8c9294;
+  outline-offset:1px;
+}
 @media(max-width:640px){
   .publications-processes{
     padding-top:36px;
