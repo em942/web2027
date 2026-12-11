@@ -814,6 +814,7 @@ h2,
 .publications-vector-carousel{
   width:100%;
   min-width:0;
+  background:#fff;
 }
 .publications-vector-banner{
   position:relative;
