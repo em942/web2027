@@ -689,6 +689,15 @@ h2,
   line-height:1.5;
 }
 
+#web .service-summary p{
+  font-size:20px;
+  line-height:1.5;
+}
+
+#web .service-summary p + p{
+  margin-top:18px;
+}
+
 
 /* Sublandings: textos de contenido unificados a 18px */
 .topic-hero-copy p,
