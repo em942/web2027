@@ -113,6 +113,7 @@ document.querySelectorAll('[data-vector-carousel]').forEach(carousel=>{
   const slides=[...carousel.querySelectorAll('.publications-vector-slide')];
   const dotsHost=carousel.querySelector('.publications-vector-dots');
   const toggle=carousel.querySelector('.publications-vector-toggle');
+  const banner=carousel.querySelector('.publications-vector-banner');
   const reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let current=0;
   let timer=null;
@@ -161,6 +162,26 @@ document.querySelectorAll('[data-vector-carousel]').forEach(carousel=>{
       timer=window.setInterval(()=>show(current+1),4000);
     }
   };
+
+  const openCurrent=()=>{
+    const activeSlide=slides[current];
+    if(!activeSlide) return;
+    window.open(activeSlide.currentSrc||activeSlide.src,'_blank','noopener');
+  };
+
+  if(banner){
+    banner.setAttribute('role','link');
+    banner.setAttribute('tabindex','0');
+    banner.setAttribute('aria-label','Abrir gráfico ampliado en una nueva pestaña');
+    banner.setAttribute('title','Abrir gráfico ampliado');
+    banner.addEventListener('click',openCurrent);
+    banner.addEventListener('keydown',event=>{
+      if(event.key==='Enter'||event.key===' '){
+        event.preventDefault();
+        openCurrent();
+      }
+    });
+  }
 
   toggle?.addEventListener('click',()=>{
     userPaused=!userPaused;
