@@ -109,24 +109,68 @@ document.querySelectorAll('.project-animation-button').forEach(button => {
 });
 
 
-/* Publicaciones: control accesible de la secuencia animada */
-const publicationsProcessesMedia=document.querySelector('.publications-processes-media');
-const publicationsProcessesToggle=document.querySelector('.publications-processes-toggle');
-if(publicationsProcessesMedia&&publicationsProcessesToggle){
-  const animatedSrc=publicationsProcessesMedia.dataset.animatedSrc;
-  const staticSrc=publicationsProcessesMedia.dataset.staticSrc;
+/* Publicaciones: carrusel SVG con paginación y contador */
+document.querySelectorAll('[data-vector-carousel]').forEach(carousel=>{
+  const slides=[...carousel.querySelectorAll('.publications-vector-slide')];
+  const dotsHost=carousel.querySelector('.publications-vector-dots');
+  const currentLabel=carousel.querySelector('.publications-vector-current');
+  const totalLabel=carousel.querySelector('.publications-vector-total');
   const reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let paused=Boolean(reduceMotion);
+  let current=0;
+  let timer=null;
 
-  const updatePublicationsProcesses=()=>{
-    publicationsProcessesMedia.src=paused?staticSrc:animatedSrc;
-    publicationsProcessesToggle.textContent=paused?'Reproducir animación':'Pausar animación';
-    publicationsProcessesToggle.setAttribute('aria-label',publicationsProcessesToggle.textContent);
+  const pad=value=>String(value).padStart(2,'0');
+  if(totalLabel) totalLabel.textContent=pad(slides.length);
+
+  const dots=slides.map((slide,index)=>{
+    const button=document.createElement('button');
+    button.type='button';
+    button.className='publications-vector-dot';
+    button.setAttribute('aria-label',`Mostrar imagen ${index+1} de ${slides.length}`);
+    button.addEventListener('click',()=>{
+      show(index);
+      restart();
+    });
+    dotsHost?.appendChild(button);
+    return button;
+  });
+
+  const show=index=>{
+    current=(index+slides.length)%slides.length;
+    slides.forEach((slide,i)=>slide.classList.toggle('is-active',i===current));
+    dots.forEach((dot,i)=>{
+      dot.classList.toggle('is-active',i===current);
+      if(i===current) dot.setAttribute('aria-current','true');
+      else dot.removeAttribute('aria-current');
+    });
+    if(currentLabel) currentLabel.textContent=pad(current+1);
   };
 
-  updatePublicationsProcesses();
-  publicationsProcessesToggle.addEventListener('click',()=>{
-    paused=!paused;
-    updatePublicationsProcesses();
+  const stop=()=>{
+    if(timer){
+      window.clearInterval(timer);
+      timer=null;
+    }
+  };
+
+  const start=()=>{
+    stop();
+    if(!reduceMotion&&slides.length>1){
+      timer=window.setInterval(()=>show(current+1),4000);
+    }
+  };
+
+  const restart=()=>{
+    start();
+  };
+
+  carousel.addEventListener('mouseenter',stop);
+  carousel.addEventListener('mouseleave',start);
+  carousel.addEventListener('focusin',stop);
+  carousel.addEventListener('focusout',event=>{
+    if(!carousel.contains(event.relatedTarget)) start();
   });
-}
+
+  show(0);
+  start();
+});
