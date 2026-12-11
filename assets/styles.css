@@ -451,8 +451,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 
 /* Bordes compartidos de botones y enlaces de acción */
 :root{
-  --button-radius:15px;
-  --compact-button-radius:10px;
+  --button-radius:999px;
 }
 
 .button-link,
@@ -460,6 +459,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .baetica-footer-payments a,
 .legal-actions a,
 .legal-actions button,
+.project-animation-button,
 .menu-toggle,
 .hero-scrollcue,
 .project-card > a:not(.project-card-link),
@@ -475,7 +475,6 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   display:inline-block;
   padding:.45em .9em;
   border:1px solid currentColor;
-  border-radius:var(--compact-button-radius);
   text-align:center;
 }
 
@@ -593,7 +592,6 @@ h2,
 #web .button-link,
 .support-branding-home .button-link{
   padding-block:calc(15px + .125lh);
-  border-radius:999px;
 }
 
 .project-card .project-card-cta,
