@@ -107,3 +107,26 @@ document.querySelectorAll('.project-animation-button').forEach(button => {
     image.src = animation.href;
   });
 });
+
+
+/* Publicaciones: control accesible de la secuencia animada */
+const publicationsProcessesMedia=document.querySelector('.publications-processes-media');
+const publicationsProcessesToggle=document.querySelector('.publications-processes-toggle');
+if(publicationsProcessesMedia&&publicationsProcessesToggle){
+  const animatedSrc=publicationsProcessesMedia.dataset.animatedSrc;
+  const staticSrc=publicationsProcessesMedia.dataset.staticSrc;
+  const reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let paused=Boolean(reduceMotion);
+
+  const updatePublicationsProcesses=()=>{
+    publicationsProcessesMedia.src=paused?staticSrc:animatedSrc;
+    publicationsProcessesToggle.textContent=paused?'Reproducir animación':'Pausar animación';
+    publicationsProcessesToggle.setAttribute('aria-label',publicationsProcessesToggle.textContent);
+  };
+
+  updatePublicationsProcesses();
+  publicationsProcessesToggle.addEventListener('click',()=>{
+    paused=!paused;
+    updatePublicationsProcesses();
+  });
+}

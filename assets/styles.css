@@ -794,3 +794,50 @@ h2,
 }
 
 /* Ajusta el titular de Desarrollo web al ancho de su columna. */
+
+
+/* Publicaciones: secuencia visual a todo el ancho combinado de las dos columnas */
+.publications-processes{
+  background:#F5F7F6;
+}
+.publications-processes-frame{
+  width:100%;
+  margin:0;
+}
+.publications-processes-media{
+  display:block;
+  width:100%;
+  max-width:1120px;
+  height:auto;
+  margin:0 auto;
+}
+.publications-processes-controls{
+  display:flex;
+  justify-content:flex-end;
+  margin-top:10px;
+}
+.publications-processes-toggle{
+  appearance:none;
+  border:0;
+  background:transparent;
+  color:var(--muted);
+  padding:6px 0;
+  font:inherit;
+  font-size:11px;
+  line-height:1.2;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  cursor:pointer;
+}
+.publications-processes-toggle:hover{
+  color:var(--ink);
+}
+.publications-processes-toggle:focus-visible{
+  outline:2px solid var(--ink);
+  outline-offset:4px;
+}
+@media(max-width:640px){
+  .publications-processes .shell{
+    width:min(100% - 30px,1120px);
+  }
+}
