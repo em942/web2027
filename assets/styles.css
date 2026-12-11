@@ -970,28 +970,6 @@ h2,
 }
 
 
-/* Desarrollo web: bloque inicial de posicionamiento */
-.web-intro-statement{
-  background:#fff;
-  color:var(--ink);
-  padding:80px 0;
-}
-.web-intro-statement h1{
-  margin:0;
-  font-size:clamp(1.65rem,3.45vw,3.6rem);
-  line-height:1.012;
-  letter-spacing:-.015em;
-  font-weight:400;
-}
-@media(max-width:640px){
-  .web-intro-statement{
-    padding:64px 0;
-  }
-  .web-intro-statement h1{
-    font-size:3rem;
-  }
-}
-
 
 /* Desarrollo web: H2 visual de la cabecera secundaria */
 .topic-hero.web-hero .web-hero-title{
