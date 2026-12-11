@@ -821,6 +821,11 @@ h2,
   width:100%;
   aspect-ratio:1060.2 / 595.3;
   overflow:hidden;
+  cursor:zoom-in;
+}
+.publications-vector-banner:focus-visible{
+  outline:2px solid #8c9294;
+  outline-offset:-2px;
 }
 .publications-vector-slide{
   position:absolute;
