@@ -826,63 +826,6 @@ h2,
 .publications-vector-slide.is-active{
   opacity:1;
 }
-.publications-vector-pagination{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:18px;
-  min-height:34px;
-  margin-top:12px;
-}
-.publications-vector-dots{
-  display:flex;
-  align-items:center;
-  gap:2px;
-}
-.publications-vector-dot{
-  appearance:none;
-  width:24px;
-  height:24px;
-  margin:0;
-  padding:0;
-  border:0;
-  border-radius:50%;
-  background:transparent;
-  position:relative;
-  cursor:pointer;
-}
-.publications-vector-dot::before{
-  content:"";
-  position:absolute;
-  width:4px;
-  height:4px;
-  left:50%;
-  top:50%;
-  transform:translate(-50%,-50%);
-  border:0;
-  border-radius:50%;
-  background:#d7d9d8;
-  transition:background .2s ease,transform .2s ease;
-}
-.publications-vector-dot.is-active::before{
-  background:#8c9294;
-  transform:translate(-50%,-50%) scale(1.15);
-}
-.publications-vector-dot:hover::before{
-  background:var(--green);
-}
-.publications-vector-dot:focus-visible{
-  outline:2px solid var(--ink);
-  outline-offset:1px;
-}
-.publications-vector-counter{
-  min-width:48px;
-  font-size:11px;
-  line-height:1;
-  letter-spacing:.08em;
-  color:var(--muted);
-  font-variant-numeric:tabular-nums;
-}
 @media(max-width:640px){
   .publications-processes{
     padding-top:36px;
