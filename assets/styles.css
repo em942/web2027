@@ -459,14 +459,12 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .legal-actions button,
 .project-animation-button,
 .menu-toggle,
-.hero-scrollcue,
 .project-card > a:not(.project-card-link),
 .legal-back,
 .baetica-footer-bar-inner > a{
   border-radius:var(--button-radius);
 }
 
-.hero-scrollcue,
 .project-card > a:not(.project-card-link),
 .legal-back,
 .baetica-footer-bar-inner > a{
@@ -480,13 +478,6 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   border:0;
 }
 
-.hero-scrollcue::after{
-  position:absolute;
-  top:100%;
-  left:50%;
-  margin:4px 0 0;
-  pointer-events:none;
-}
 
 /* Extensión controlada del estilo de Desarrollo web al resto del proyecto */
 
