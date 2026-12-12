@@ -374,15 +374,11 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .process-grid span{display:block;margin-bottom:32px;color:var(--green);font-size:12px;letter-spacing:.08em}
 .process-grid strong{display:block;margin-bottom:8px;font-size:17px}
 .process-grid p{margin:0;color:#60686a;font-size:14px;line-height:1.55}
-.topic-cta-copy{padding-top:46px}
-.topic-cta-copy p{margin:0;font-size:20px;line-height:1.55;color:#b9c3c6}
-
 @media(max-width:900px){
   .topic-hero-grid{grid-template-columns:1fr;gap:36px}
   .topic-hero{padding:82px 0 72px}
   .topic-hero-copy{padding-top:0}
   .process-grid{grid-template-columns:repeat(2,1fr)}
-  .topic-cta-copy{padding-top:0}
 }
 @media(max-width:640px){
   .topic-hero h1{font-size:3rem}
@@ -390,17 +386,6 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   .process-grid{grid-template-columns:1fr}
 }
 
-
-/* Textos a la derecha de H1/H2 en sublandings: cuerpo y alineación unificados */
-.topic-hero-copy p,
-.topic-hero-copy p:first-child,
-.topic-hero ~ .section .section-heading > p,
-.topic-hero ~ .section .service-summary p,
-.topic-hero ~ .section .topic-cta-copy p{
-  font-size:18px;
-  line-height:1.5;
-  text-align:left;
-}
 
 /* Botones en sublandings: verde en reposo, azul oscuro en hover */
 .topic-hero .button-link,
@@ -460,22 +445,16 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .project-animation-button,
 .menu-toggle,
 .project-card > a:not(.project-card-link),
-.legal-back,
-.baetica-footer-bar-inner > a{
+.legal-back{
   border-radius:var(--button-radius);
 }
 
 .project-card > a:not(.project-card-link),
-.legal-back,
-.baetica-footer-bar-inner > a{
+.legal-back{
   display:inline-block;
   padding:.45em .9em;
   border:1px solid currentColor;
   text-align:center;
-}
-
-.baetica-footer-bar-inner > a{
-  border:0;
 }
 
 
@@ -685,14 +664,6 @@ h2,
 
 #web .service-summary p + p{
   margin-top:18px;
-}
-
-
-/* Sublandings: textos de contenido unificados a 18px */
-.topic-hero-copy p,
-.topic-hero ~ .section p:not(.eyebrow){
-  font-size:18px;
-  line-height:1.5;
 }
 
 
@@ -941,8 +912,7 @@ h2,
 .section-heading > p,
 .topic-hero-copy p,
 .topic-hero-copy p:first-child,
-.service-summary p,
-.topic-cta-copy p{
+.service-summary p{
   font-size:20px;
   line-height:1.5;
 }
