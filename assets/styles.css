@@ -990,3 +990,17 @@ h2,
 @media(max-width:900px){
   .projects-title span{white-space:normal}
 }
+
+
+/* Tipografía común para todos los botones con texto */
+.button-link,
+.contact-form button,
+.project-card .project-card-cta,
+.project-card .project-animation-button,
+.baetica-footer-payments a{
+  font-family:inherit;
+  font-size:12px;
+  font-weight:400;
+  letter-spacing:.03em;
+  text-transform:uppercase;
+}
