@@ -165,9 +165,6 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   }
 }
 
-.hero-scrollcue{position:absolute;right:28px;bottom:58px;z-index:4;color:#fff;font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.72}
-.hero-scrollcue::after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.55);margin:10px auto 0}
-@media(max-width:640px){.hero-scrollcue{right:16px;bottom:48px}}
 
 
 /* Footer inspirado en baetica.com */
