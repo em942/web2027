@@ -56,7 +56,7 @@ a{color:inherit;text-decoration:none}
 }
 .hero{position:relative;min-height:calc(100vh - 64px);display:flex;align-items:flex-end;overflow:hidden;background:#1f2729}
 .hero-media,.hero-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero-fallback{z-index:0}.hero-media{z-index:1}
-.hero-fallback{background:linear-gradient(135deg,#495055,#1a2225)}
+.hero-fallback{background:#1f2729 url("baetica-reporting-poster.jpg") center/cover no-repeat}
 .hero-overlay{position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,rgba(0,28,40,.58),rgba(0,28,40,.12))}
 .hero-content{position:relative;z-index:3;padding:0 0 64px}
 .hero h1{margin:0;color:#fff;font-size:clamp(2.6rem,6vw,5.7rem);line-height:.96;letter-spacing:-.015em;max-width:760px}
@@ -961,4 +961,10 @@ h2,
   font-weight:400;
   letter-spacing:.03em;
   text-transform:uppercase;
+}
+
+
+/* Accesibilidad: reducir movimiento en vídeo de portada */
+@media (prefers-reduced-motion: reduce){
+  .hero-media{display:none}
 }
