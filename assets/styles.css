@@ -112,6 +112,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .contact-form textarea{resize:vertical}
 .privacy{display:flex!important;grid-template-columns:auto 1fr!important;align-items:center;gap:8px!important}
 .privacy input{width:auto}
+.privacy a{text-decoration:underline;text-underline-offset:2px}
 .contact-form button{justify-self:start;border:0;background:var(--ink);color:#fff;padding:11px 18px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
 
 
