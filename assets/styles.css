@@ -985,3 +985,8 @@ h2,
     font-size:3rem;
   }
 }
+
+.projects-title span{display:block;white-space:nowrap}
+@media(max-width:900px){
+  .projects-title span{white-space:normal}
+}
