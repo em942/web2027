@@ -105,6 +105,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 .contact-details{margin-top:auto;padding-top:20px;font-style:normal}
 .contact-details a{text-decoration:underline;text-underline-offset:.2em}
 .contact-details a:hover,.contact-details a:focus-visible{color:var(--muted)}
+.contact-section{background:var(--soft)}
 .contact-form{display:grid;gap:14px}
 .contact-form label{display:grid;gap:6px}
 .contact-form label>span{font-size:11px;color:#7a8081}
