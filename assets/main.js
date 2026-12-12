@@ -1,3 +1,25 @@
+/* Vídeo de portada y preferencia de movimiento */
+const heroVideo=document.querySelector('.hero-media');
+if(heroVideo){
+  const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const syncHeroVideo=()=>{
+    if(reducedMotion.matches){
+      heroVideo.pause();
+    }else{
+      const playPromise=heroVideo.play();
+      if(playPromise&&typeof playPromise.catch==='function'){
+        playPromise.catch(()=>{});
+      }
+    }
+  };
+  syncHeroVideo();
+  if(typeof reducedMotion.addEventListener==='function'){
+    reducedMotion.addEventListener('change',syncHeroVideo);
+  }else if(typeof reducedMotion.addListener==='function'){
+    reducedMotion.addListener(syncHeroVideo);
+  }
+}
+
 const toggle=document.querySelector('.menu-toggle');
 const nav=document.querySelector('.site-nav');
 if(toggle&&nav){
