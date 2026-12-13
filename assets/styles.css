@@ -349,7 +349,26 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 }
 .legal-table th{font-weight:700;color:var(--ink)}
 .legal-actions{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0}
-.legal-back{display:inline-block;margin-top:45px;font-weight:700;color:var(--green)}
+.legal-back{
+  display:inline-block;
+  margin-top:45px;
+  margin-bottom:48px;
+  padding:12px 18px;
+  background:var(--green);
+  color:var(--ink);
+  font-family:inherit;
+  font-size:12px;
+  font-weight:400;
+  letter-spacing:.03em;
+  text-transform:uppercase;
+  text-decoration:none !important;
+  transition:background .2s ease,color .2s ease;
+}
+.legal-back:hover,
+.legal-back:focus-visible{
+  background:var(--ink);
+  color:#fff;
+}
 
 
 /* Landing Publicaciones */
