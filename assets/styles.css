@@ -353,7 +353,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   display:inline-block;
   margin-top:45px;
   margin-bottom:48px;
-  padding:12px 18px;
+  padding:11px 18px;
   background:var(--green);
   color:var(--ink);
   font-family:inherit;
