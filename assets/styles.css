@@ -338,7 +338,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   line-height:1.05;letter-spacing:-.025em;
 }
 .legal-content h3{margin:32px 0 10px;font-size:18px}
-.legal-content p,.legal-content li{font-size:18px;line-height:1.6;color:#394346}
+.legal-content p,.legal-content li{font-size:16px;line-height:1.5;color:#394346}
 .legal-content ul{padding-left:20px}
 .legal-content a{text-decoration:underline;text-underline-offset:2px}
 .legal-table-wrap{overflow-x:auto;margin:24px 0}
@@ -767,8 +767,8 @@ h2,
 
 /* Tipografía páginas legales */
 .legal-content p{
-  font-size:18px;
-  line-height:1.6;
+  font-size:16px;
+  line-height:1.5;
 }
 .legal-content h2{
   font-size:24px;
