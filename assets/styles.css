@@ -468,11 +468,15 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
   border-radius:var(--button-radius);
 }
 
-.project-card > a:not(.project-card-link),
-.legal-back{
+.project-card > a:not(.project-card-link){
   display:inline-block;
   padding:.45em .9em;
   border:1px solid currentColor;
+  text-align:center;
+}
+.legal-back{
+  display:inline-block;
+  border:0;
   text-align:center;
 }
 
