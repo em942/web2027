@@ -325,7 +325,7 @@ h2{font-size:clamp(2.2rem,4.6vw,4.8rem);line-height:.98;letter-spacing:-.015em;m
 
 
 /* Páginas legales */
-.legal-page{padding:80px 0 100px}
+.legal-page{padding:80px 0 0}
 .legal-header{max-width:860px;margin-bottom:58px}
 .legal-header h1{
   margin:0;font-size:clamp(2.8rem,6vw,5.6rem);
